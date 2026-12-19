@@ -1,0 +1,2738 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>小學科學互動實驗室：兒童常患的疾病（小小醫生診症室）</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Google Fonts 繁體中文圓體/黑體以提升小學生閱讀體驗 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            touch-action: manipulation;
+            user-select: none;
+            -webkit-user-select: none;
+            background-color: #f0fdfa;
+        }
+        /* 淺色醫療與健康科學圖示斜行排列背景圖層（單檔相容） */
+        .science-bg-layer {
+            position: fixed;
+            inset: 0;
+            z-index: -1;
+            pointer-events: none;
+            background-color: #f0fdfa;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320' viewBox='0 0 320 320'%3E%3Cg stroke='%235eead4' stroke-width='1.2' stroke-dasharray='4 10' opacity='0.42'%3E%3Cline x1='0' y1='0' x2='320' y2='320'/%3E%3Cline x1='160' y1='0' x2='320' y2='160'/%3E%3Cline x1='0' y1='160' x2='160' y2='320'/%3E%3C/g%3E%3Cg transform='translate(40,40) rotate(-25)' fill='none' stroke='%2314b8a6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Cpath d='M-11 -16 V-4 A11 11 0 0 0 11 -4 V-16'/%3E%3Ccircle cx='-11' cy='-16' r='2'/%3E%3Ccircle cx='11' cy='-16' r='2'/%3E%3Cpath d='M0 7 V13 A6 6 0 0 0 12 13 V5'/%3E%3Ccircle cx='12' cy='2' r='4'/%3E%3C/g%3E%3Cg transform='translate(200,40) rotate(-25)' fill='none' stroke='%230ea5e9' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Cpath d='M-4 -16 A4 4 0 0 1 4 -16 V4 A7.5 7.5 0 1 1 -4 4 Z'/%3E%3Ccircle cx='0' cy='11' r='3.4' fill='%230ea5e9' stroke='none'/%3E%3Cline x1='0' y1='7' x2='0' y2='-6'/%3E%3Cline x1='7' y1='-10' x2='11' y2='-10'/%3E%3Cline x1='7' y1='-4' x2='10' y2='-4'/%3E%3Cline x1='7' y1='2' x2='11' y2='2'/%3E%3C/g%3E%3Cg transform='translate(120,120) rotate(-25)' fill='none' stroke='%2306b6d4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Cpath d='M0 -17 L13 -11 V1 C13 10 7 15 0 18 C-7 15 -13 10 -13 1 V-11 Z'/%3E%3Cline x1='0' y1='-6' x2='0' y2='6'/%3E%3Cline x1='-6' y1='0' x2='6' y2='0'/%3E%3C/g%3E%3Cg transform='translate(280,120) rotate(-25)' fill='none' stroke='%2314b8a6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Crect x='-13' y='-8' width='26' height='16' rx='4'/%3E%3Cpath d='M-13 -5 C-20 -5 -20 5 -13 5'/%3E%3Cpath d='M13 -5 C20 -5 20 5 13 5'/%3E%3Cline x1='-8' y1='-2' x2='8' y2='-2'/%3E%3Cline x1='-8' y1='3' x2='8' y2='3'/%3E%3C/g%3E%3Cg transform='translate(40,200) rotate(-25)' fill='none' stroke='%2338bdf8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.32'%3E%3Cline x1='0' y1='-19' x2='0' y2='-11'/%3E%3Crect x='-5' y='-11' width='10' height='20' rx='2'/%3E%3Cline x1='-8' y1='9' x2='8' y2='9'/%3E%3Cline x1='0' y1='9' x2='0' y2='17'/%3E%3Cline x1='-5' y1='17' x2='5' y2='17'/%3E%3Cline x1='-2' y1='-5' x2='2' y2='-5'/%3E%3Cline x1='-2' y1='0' x2='2' y2='0'/%3E%3Cline x1='-2' y1='5' x2='2' y2='5'/%3E%3C/g%3E%3Cg transform='translate(200,200) rotate(-25)' fill='none' stroke='%2314b8a6' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Ccircle cx='-3' cy='-3' r='10'/%3E%3Cline x1='4.5' y1='4.5' x2='14' y2='14' stroke-width='3'/%3E%3Ccircle cx='-3' cy='-3' r='3.5'/%3E%3Cline x1='-3' y1='-9' x2='-3' y2='-7'/%3E%3Cline x1='-3' y1='1' x2='-3' y2='3'/%3E%3Cline x1='-9' y1='-3' x2='-7' y2='-3'/%3E%3Cline x1='1' y1='-3' x2='3' y2='-3'/%3E%3C/g%3E%3Cg transform='translate(120,280) rotate(-25)' fill='none' stroke='%230ea5e9' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Ccircle cx='-6' cy='4' r='8'/%3E%3Ccircle cx='7' cy='-5' r='5.5'/%3E%3Ccircle cx='9' cy='9' r='3.5'/%3E%3Cpath d='M-9 1 A4 4 0 0 1 -5 -1'/%3E%3Cpath d='M5 -7 A2.5 2.5 0 0 1 8 -7'/%3E%3C/g%3E%3Cg transform='translate(280,280) rotate(-25)' fill='none' stroke='%2306b6d4' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round' opacity='0.30'%3E%3Crect x='-14' y='-9' width='28' height='21' rx='4'/%3E%3Cpath d='M-6 -9 V-13 A2 2 0 0 1 -4 -15 H4 A2 2 0 0 1 6 -13 V-9'/%3E%3Cline x1='0' y1='-3' x2='0' y2='6'/%3E%3Cline x1='-4.5' y1='1.5' x2='4.5' y2='1.5'/%3E%3C/g%3E%3Cg fill='%2314b8a6' opacity='0.24'%3E%3Ccircle cx='80' cy='80' r='2.2'/%3E%3Ccircle cx='94' cy='94' r='1.4'/%3E%3Ccircle cx='66' cy='66' r='1.4'/%3E%3Ccircle cx='240' cy='80' r='2.2'/%3E%3Ccircle cx='254' cy='94' r='1.4'/%3E%3Ccircle cx='226' cy='66' r='1.4'/%3E%3Ccircle cx='160' cy='160' r='2.2'/%3E%3Ccircle cx='174' cy='174' r='1.4'/%3E%3Ccircle cx='146' cy='146' r='1.4'/%3E%3Ccircle cx='80' cy='240' r='2.2'/%3E%3Ccircle cx='94' cy='254' r='1.4'/%3E%3Ccircle cx='66' cy='226' r='1.4'/%3E%3Ccircle cx='240' cy='240' r='2.2'/%3E%3Ccircle cx='254' cy='254' r='1.4'/%3E%3Ccircle cx='226' cy='226' r='1.4'/%3E%3C/g%3E%3C/svg%3E");
+            background-repeat: repeat;
+            background-size: 280px 280px;
+        }
+        /* 自訂按鈕按壓與漸變效果 */
+        .btn-touch {
+            transition: transform 0.12s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.15s ease;
+        }
+        .btn-touch:active {
+            transform: scale(0.95);
+        }
+        /* 畫布容器自適應 */
+        #simCanvas {
+            display: block;
+            width: 100%;
+            height: 100%;
+            border-radius: 1rem;
+            cursor: pointer;
+        }
+        /* 呼吸燈動畫提示 */
+        @keyframes pulse-soft {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.72; }
+        }
+        .animate-pulse-soft {
+            animation: pulse-soft 2s infinite;
+        }
+        /* 密碼錯誤搖晃動畫 */
+        @keyframes shake-soft {
+            0%, 100% { transform: translateX(0); }
+            20% { transform: translateX(-6px); }
+            40% { transform: translateX(6px); }
+            60% { transform: translateX(-4px); }
+            80% { transform: translateX(4px); }
+        }
+        .animate-shake {
+            animation: shake-soft 0.35s ease-in-out;
+        }
+    </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col relative">
+
+    <!-- 淺色斜行醫療實驗圖示背景層 -->
+    <div aria-hidden="true" class="science-bg-layer"></div>
+
+    <!-- 頂部標題列 -->
+    <header class="bg-gradient-to-r from-teal-600 via-cyan-600 to-sky-600 text-white shadow-md px-4 py-3 md:px-6 md:py-3.5">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-3">
+                <div class="bg-white/20 p-2 rounded-xl backdrop-blur-sm">
+                    <!-- 醫療盾牌 SVG 圖示 -->
+                    <svg class="w-7 h-7 text-amber-200" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3zm0 5v6m-3-3h6" />
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="text-lg sm:text-xl md:text-2xl font-black tracking-wide">小三科學互動診症室：兒童常患的疾病</h1>
+                    <p class="text-xs sm:text-sm text-teal-50 hidden sm:block">化身小小醫生，觀察常見疾病症狀、傳播途徑並配對正確預防與護理方法</p>
+                </div>
+            </div>
+
+            <!-- 狀態圖例與功能頁籤 -->
+            <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+                <div class="hidden xl:flex items-center gap-2.5 bg-white/15 px-3 py-1.5 rounded-xl backdrop-blur-sm text-xs font-bold">
+                    <div class="flex items-center gap-1">
+                        <span class="w-3 h-3 rounded-full bg-rose-400 border border-white inline-block"></span>
+                        <span>傳染病</span>
+                    </div>
+                    <span class="text-white/50">|</span>
+                    <div class="flex items-center gap-1">
+                        <span class="w-3 h-3 rounded-full bg-sky-300 border border-white inline-block"></span>
+                        <span>非傳染病</span>
+                    </div>
+                    <span class="text-white/50">|</span>
+                    <div class="flex items-center gap-1">
+                        <span class="w-3 h-3 rounded-full bg-emerald-400 border border-white inline-block"></span>
+                        <span>正確防護</span>
+                    </div>
+                </div>
+
+                <!-- 頁籤切換與教師設定按鈕 -->
+                <div class="flex items-center gap-1.5 bg-slate-900/25 p-1 rounded-xl backdrop-blur-sm">
+                    <button id="tabBtnLab" onclick="switchTab('lab')" class="btn-touch px-3 py-1.5 rounded-lg bg-white text-teal-700 font-black text-xs sm:text-sm shadow-sm flex items-center gap-1.5">
+                        <span>🩺</span>
+                        <span>小小醫生診症室</span>
+                    </button>
+                    <button id="tabBtnQuiz" onclick="switchTab('quiz')" class="btn-touch px-3 py-1.5 rounded-lg text-white hover:bg-white/15 font-bold text-xs sm:text-sm flex items-center gap-1.5 transition">
+                        <span>📝</span>
+                        <span>課後小測驗 (10題)</span>
+                    </button>
+                    <button id="btnTeacherSettings" onclick="openTeacherModal()" title="教師 Google Sheet 設定（需密碼）" class="btn-touch px-2.5 py-1.5 rounded-lg text-teal-50 hover:bg-white/20 font-bold text-xs sm:text-sm flex items-center gap-1 transition">
+                        <span>⚙️</span>
+                        <span class="hidden sm:inline">教師設定</span>
+                        <span id="apiStatusDot" class="w-2 h-2 rounded-full bg-amber-300"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主內容區：小小醫生互動診症室分頁 -->
+    <main id="labSection" class="flex-1 max-w-7xl w-full mx-auto p-3 md:p-4 flex flex-col gap-3 md:gap-4">
+
+        <!-- 1. 即時觀察提示卡（小小醫生診症報告） -->
+        <section id="observationCard" class="bg-white/95 border-l-8 border-teal-500 rounded-2xl shadow-sm p-3.5 md:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 transition-all duration-300">
+            <div class="flex items-start gap-3">
+                <div id="obsIcon" class="w-12 h-12 sm:w-14 sm:h-14 bg-teal-50 border border-teal-100 p-1 rounded-xl shrink-0 flex items-center justify-center overflow-hidden">
+                    <img id="obsIconImg" src="./assets/patient_flu.png?v=blue2" alt="小病人圖示" class="w-full h-full object-contain">
+                </div>
+                <div>
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span class="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-md bg-teal-100 text-teal-800">小小醫生觀察筆記</span>
+                        <h2 id="obsTitle" class="font-bold text-base sm:text-lg text-slate-800">傷風／流行性感冒：發燒、咳嗽、流鼻水</h2>
+                    </div>
+                    <p id="obsDesc" class="text-sm sm:text-base text-slate-600 mt-1 leading-relaxed">
+                        請點擊畫面上的小病人進行檢查，再在下方「第二步」選擇正確的預防與護理措施，看看病菌和病情會有什麼變化！
+                    </p>
+                </div>
+            </div>
+            <!-- 疾病類型與狀態標籤 -->
+            <div class="shrink-0 self-end sm:self-center">
+                <span id="diseaseStatusBadge" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-bold bg-rose-50 text-rose-700 border border-rose-200">
+                    ⚠️ 傳染病｜飛沫傳播
+                </span>
+            </div>
+        </section>
+
+        <!-- 2. 第一身醫生視角互動診症室畫布區（自適應電腦／iPad／手機比例） -->
+        <section class="relative w-full h-[390px] sm:h-[430px] lg:h-[455px] bg-[#E8F6F8] rounded-2xl shadow-lg overflow-hidden border-2 border-teal-200/80">
+            <canvas id="simCanvas"></canvas>
+
+            <!-- 畫布頂部懸浮診斷儀表卡（響應式精簡防重疊） -->
+            <div class="absolute top-2.5 sm:top-3 left-2.5 sm:left-3 right-2.5 sm:right-3 flex justify-between items-start pointer-events-none gap-2">
+                <!-- 左側：體溫與傳染性卡 -->
+                <div class="bg-white/92 backdrop-blur-md rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 shadow-md border border-slate-200/80 flex items-center gap-2 sm:gap-2.5 max-w-[48%]">
+                    <div class="relative w-3 sm:w-4 h-8 sm:h-10 bg-slate-200 rounded-full overflow-hidden border border-slate-300 flex flex-col justify-end p-0.5 shrink-0">
+                        <div id="tempBar" class="w-full bg-rose-500 rounded-full transition-all duration-300" style="height: 80%;"></div>
+                    </div>
+                    <div class="min-w-0">
+                        <div id="patientNameTag" class="text-[10px] sm:text-xs font-bold text-slate-500 truncate">小病人：傷風／流感</div>
+                        <div id="tempText" class="text-base sm:text-xl font-black text-rose-600 leading-tight">38.8°C</div>
+                        <div id="contagionLabel" class="text-[10px] sm:text-[11px] font-bold text-rose-600 hidden truncate">傳染病（飛沫傳播）</div>
+                    </div>
+                </div>
+
+                <!-- 中間第一身互動提示（平板橫向與電腦顯示） -->
+                <div class="hidden lg:flex items-center gap-1.5 bg-slate-900/65 text-white/95 text-xs px-3.5 py-1.5 rounded-full backdrop-blur-sm">
+                    <span>🩺 第一身醫生視角：點選桌面診症工具，或直接點擊小病人替他檢查！</span>
+                </div>
+
+                <!-- 右側：防護與護理指數卡 -->
+                <div class="bg-white/92 backdrop-blur-md rounded-xl px-2 py-1.5 sm:px-3 sm:py-2 shadow-md border border-slate-200/80 flex items-center gap-2 min-w-[112px] sm:min-w-[165px] max-w-[46%]">
+                    <div class="text-right flex-1 min-w-0">
+                        <div class="text-[10px] sm:text-xs font-bold text-slate-500 truncate">護理防護度</div>
+                        <div id="careScoreText" class="text-base sm:text-xl font-black text-teal-600 leading-tight">0%</div>
+                        <div class="w-full h-1.5 sm:h-2 bg-slate-200 rounded-full overflow-hidden mt-1">
+                            <div id="careProgressBar" class="h-full bg-emerald-500 rounded-full transition-all duration-300" style="width: 0%;"></div>
+                        </div>
+                        <div id="spreadRiskLabel" class="text-[10px] sm:text-[11px] font-bold text-rose-600 mt-0.5 hidden truncate">傳播風險：偏高</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 醫生診症桌第一身互動工具列（擺放於前景木桌上，支援電腦／iPad／手機輕觸） -->
+            <div class="absolute bottom-2 sm:bottom-2.5 left-1/2 -translate-x-1/2 z-10 flex items-center justify-center gap-1.5 sm:gap-2.5 w-[94%] sm:w-auto">
+                <button id="btnTool_head" type="button" onclick="examinePatient('head')" class="btn-touch whitespace-nowrap flex-1 sm:flex-initial bg-white/92 hover:bg-white backdrop-blur-sm border-2 border-amber-200/90 hover:border-teal-500 rounded-xl px-2 py-1 sm:px-3.5 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 text-[11px] sm:text-xs font-black text-slate-700 transition">
+                    <img src="./assets/tool_thermometer.png" alt="額溫槍" class="w-6 h-6 sm:w-7 sm:h-7 object-contain shrink-0 pointer-events-none">
+                    <span class="hidden sm:inline">額溫槍探熱</span>
+                    <span class="sm:hidden">探熱</span>
+                </button>
+                <button id="btnTool_face" type="button" onclick="examinePatient('face')" class="btn-touch whitespace-nowrap flex-1 sm:flex-initial bg-white/92 hover:bg-white backdrop-blur-sm border-2 border-amber-200/90 hover:border-teal-500 rounded-xl px-2 py-1 sm:px-3.5 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 text-[11px] sm:text-xs font-black text-slate-700 transition">
+                    <img src="./assets/tool_stethoscope.png" alt="聽診器" class="w-6 h-6 sm:w-7 sm:h-7 object-contain shrink-0 pointer-events-none">
+                    <span class="hidden sm:inline">聽診器檢查</span>
+                    <span class="sm:hidden">聽診</span>
+                </button>
+                <button id="btnTool_hands" type="button" onclick="examinePatient('hands')" class="btn-touch whitespace-nowrap flex-1 sm:flex-initial bg-white/92 hover:bg-white backdrop-blur-sm border-2 border-amber-200/90 hover:border-teal-500 rounded-xl px-2 py-1 sm:px-3.5 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 text-[11px] sm:text-xs font-black text-slate-700 transition">
+                    <img src="./assets/tool_magnifier.png" alt="放大鏡" class="w-6 h-6 sm:w-7 sm:h-7 object-contain shrink-0 pointer-events-none">
+                    <span class="hidden sm:inline">放大鏡細看</span>
+                    <span class="sm:hidden">細看</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- 3. 教師與學生控制面板（三欄式架構） -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-3 md:gap-4">
+
+            <!-- 卡片 A：第一步 選擇小病人（5 種香港小三常見兒童疾病） -->
+            <div class="lg:col-span-4 bg-white/95 rounded-2xl p-3.5 md:p-4 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div class="text-sm font-black text-slate-700 mb-2.5 flex items-center gap-1.5">
+                    <span class="text-lg">🏥</span> 第一步：選擇小病人（疾病情境）
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-2">
+                    <button id="btnDisease_flu" onclick="selectDisease('flu')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-teal-600 bg-teal-50 text-teal-800 font-bold text-xs shadow-sm">
+                        <img src="./assets/patient_flu.png?v=blue2" alt="傷風／流感" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
+                        <span>傷風／流感</span>
+                    </button>
+                    <button id="btnDisease_hfmd" onclick="selectDisease('hfmd')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-teal-50 text-slate-700 font-bold text-xs">
+                        <img src="./assets/patient_hfmd.png?v=blue2" alt="手足口病" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
+                        <span>手足口病</span>
+                    </button>
+                    <button id="btnDisease_chickenpox" onclick="selectDisease('chickenpox')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-teal-50 text-slate-700 font-bold text-xs">
+                        <img src="./assets/patient_chickenpox.png?v=blue2" alt="水痘" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
+                        <span>水痘</span>
+                    </button>
+                    <button id="btnDisease_pinkeye" onclick="selectDisease('pinkeye')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-teal-50 text-slate-700 font-bold text-xs">
+                        <img src="./assets/patient_pinkeye.png?v=blue2" alt="紅眼症" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
+                        <span>紅眼症</span>
+                    </button>
+                    <button id="btnDisease_asthma" onclick="selectDisease('asthma')" class="btn-touch col-span-2 sm:col-span-1 lg:col-span-2 xl:col-span-2 flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-sky-50 text-slate-700 font-bold text-xs">
+                        <img src="./assets/patient_asthma.png?v=blue2" alt="哮喘" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
+                        <span>哮喘（非傳染病）</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 卡片 B：第二步 配對正確預防與護理措施 -->
+            <div class="lg:col-span-5 bg-white/95 rounded-2xl p-3.5 md:p-4 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div class="flex items-center justify-between mb-2.5 gap-2">
+                    <div class="text-sm font-black text-slate-700 flex items-center gap-1.5">
+                        <span class="text-lg">💊</span> 第二步：點擊配對預防與護理方法
+                    </div>
+                    <span id="matchedCountPill" class="text-[11px] font-black px-2 py-0.5 rounded-full bg-teal-100 text-teal-800 shrink-0">
+                        已配對 0 / 4
+                    </span>
+                </div>
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+                    <button id="btnAction_mask" onclick="toggleAction('mask')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50 text-slate-700 font-bold text-xs">
+                        <span class="text-lg mb-0.5">😷</span>
+                        <span>戴上口罩</span>
+                    </button>
+                    <button id="btnAction_wash" onclick="toggleAction('wash')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50 text-slate-700 font-bold text-xs">
+                        <span class="text-lg mb-0.5">🧼</span>
+                        <span>勤用梘液洗手</span>
+                    </button>
+                    <button id="btnAction_vaccine" onclick="toggleAction('vaccine')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50 text-slate-700 font-bold text-xs">
+                        <span class="text-lg mb-0.5">💉</span>
+                        <span>接種疫苗</span>
+                    </button>
+                    <button id="btnAction_rest" onclick="toggleAction('rest')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50 text-slate-700 font-bold text-xs">
+                        <span class="text-lg mb-0.5">🏠</span>
+                        <span>留家休息隔離</span>
+                    </button>
+                    <button id="btnAction_noTouch" onclick="toggleAction('noTouch')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50 text-slate-700 font-bold text-xs">
+                        <span class="text-lg mb-0.5">🚫</span>
+                        <span>不揉眼抓疱共用</span>
+                    </button>
+                    <button id="btnAction_meds" onclick="toggleAction('meds')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50 text-slate-700 font-bold text-xs">
+                        <span class="text-lg mb-0.5">💨</span>
+                        <span>避致敏原／醫囑用藥</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- 卡片 C：課堂輔助顯示與重置 -->
+            <div class="lg:col-span-3 bg-white/95 rounded-2xl p-3.5 md:p-4 shadow-sm border border-slate-200/80 flex flex-col justify-between">
+                <div class="text-sm font-black text-slate-700 mb-2.5 flex items-center gap-1.5">
+                    <span class="text-lg">🎓</span> 課堂輔助顯示
+                </div>
+                <div class="flex flex-col gap-2">
+                    <div class="grid grid-cols-2 gap-2">
+                        <button id="btnToggleGerms" onclick="toggleGerms()" class="btn-touch py-2 px-2 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 font-bold text-xs flex items-center justify-center gap-1">
+                            <span>🦠</span> 微觀病菌：開
+                        </button>
+                        <button id="btnToggleLabels" onclick="toggleLabels()" class="btn-touch py-2 px-2 rounded-xl border-2 border-slate-200 bg-slate-50 text-slate-700 font-bold text-xs flex items-center justify-center gap-1">
+                            <span>🏷️</span> 傳播標籤：關
+                        </button>
+                    </div>
+                    <button id="btnResetLab" onclick="resetExperiment()" class="btn-touch w-full py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs sm:text-sm flex items-center justify-center gap-1.5 shadow-sm">
+                        <span>🔄</span> 重置診症室（重新配對）
+                    </button>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- 主內容區：課後小測驗分頁 -->
+    <section id="quizSection" class="hidden flex-1 max-w-4xl w-full mx-auto p-3 md:p-6 flex flex-col gap-4">
+
+        <!-- 階段 1：學生登入卡片 -->
+        <div id="quizLoginCard" class="bg-white/95 rounded-3xl shadow-lg border border-slate-200 p-6 sm:p-8 my-auto">
+            <div class="text-center max-w-lg mx-auto">
+                <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-teal-100 text-teal-600 text-3xl mb-4 shadow-inner">
+                    📝
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-800">兒童常患的疾病：課後小測驗</h2>
+                <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                    共 <span class="font-bold text-teal-600">10 題</span> 選擇題（由淺入深，包含常見迷思辨析，每題 10 分，滿分 100 分）。完成後自動批改並將成績傳送給老師！
+                </p>
+
+                <!-- 雲端連線狀態提示 -->
+                <div id="loginApiBadge" class="mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200">
+                    <span>⚠️ 尚未連結教師 Google Sheet（目前為本地練習模式）</span>
+                </div>
+            </div>
+
+            <form id="studentLoginForm" onsubmit="startQuiz(event)" class="max-w-md mx-auto mt-6 space-y-4">
+                <div>
+                    <label for="inputClass" class="block text-sm font-black text-slate-700 mb-1.5">1. 請輸入你的「班級」</label>
+                    <input type="text" id="inputClass" required placeholder="例如：3A 或 三年甲班"
+                        class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-teal-500 focus:outline-none text-base font-bold text-slate-800 bg-slate-50 focus:bg-white transition">
+                </div>
+                <div>
+                    <label for="inputSeat" class="block text-sm font-black text-slate-700 mb-1.5">2. 請輸入你的「學號 / 班號」</label>
+                    <input type="text" id="inputSeat" required placeholder="例如：01 或 15"
+                        class="w-full px-4 py-3 rounded-xl border-2 border-slate-200 focus:border-teal-500 focus:outline-none text-base font-bold text-slate-800 bg-slate-50 focus:bg-white transition">
+                </div>
+                <div id="loginErrorMsg" class="hidden text-sm font-bold text-red-600 bg-red-50 px-3 py-2 rounded-xl border border-red-200">
+                    請完整填寫班級與學號喔！
+                </div>
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="button" onclick="switchTab('lab')" class="btn-touch flex-1 py-3 px-4 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-base">
+                        ← 回去再看一次診症室
+                    </button>
+                    <button type="submit" class="btn-touch flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white font-black text-base shadow-md">
+                        開始測驗 🚀
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- 階段 2：作答進行中介面 -->
+        <div id="quizPlayCard" class="hidden bg-white/95 rounded-3xl shadow-lg border border-slate-200 p-5 sm:p-7 flex flex-col gap-5">
+            <!-- 頂部學生資訊與進度條 -->
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
+                <div class="flex items-center gap-2 text-sm font-bold text-slate-600">
+                    <span class="bg-teal-100 text-teal-800 px-2.5 py-1 rounded-lg">班級：<span id="displayClass">3A</span></span>
+                    <span class="bg-sky-100 text-sky-800 px-2.5 py-1 rounded-lg">學號：<span id="displaySeat">01</span></span>
+                </div>
+                <div class="text-sm font-black text-slate-700">
+                    已完成：<span id="answeredCountText" class="text-teal-600">0</span> / 10 題
+                </div>
+            </div>
+
+            <!-- 10 題題號快速導覽列 -->
+            <div id="questionNavPills" class="grid grid-cols-5 sm:grid-cols-10 gap-1.5">
+                <!-- 由 JS 動態產生 1~10 題號按鈕 -->
+            </div>
+
+            <!-- 當前題目區 -->
+            <div class="bg-slate-50 rounded-2xl p-4 sm:p-6 border border-slate-200/80">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+                    <span id="qNumberBadge" class="text-sm font-black text-teal-700 bg-teal-100 px-3 py-1 rounded-full">第 1 題 / 共 10 題</span>
+                    <span id="qDifficultyBadge" class="text-xs font-bold px-3 py-1 rounded-full bg-emerald-100 text-emerald-800">⭐ 基礎認識題</span>
+                </div>
+                <h3 id="qTitleText" class="text-lg sm:text-xl font-black text-slate-800 leading-relaxed">
+                    題目載入中...
+                </h3>
+
+                <!-- 四選一選項容器 -->
+                <div id="qOptionsContainer" class="mt-4 grid grid-cols-1 gap-3">
+                    <!-- 由 JS 動態產生選項 -->
+                </div>
+            </div>
+
+            <!-- 未作答提醒訊息框 -->
+            <div id="quizWarningBox" class="hidden bg-amber-50 border-l-4 border-amber-500 text-amber-900 p-3 rounded-xl text-sm font-bold flex items-center justify-between">
+                <span id="quizWarningText">還有題目沒有作答喔！</span>
+                <button onclick="jumpToFirstUnanswered()" class="underline text-amber-800 hover:text-amber-950 ml-2 shrink-0">跳到未作答題目 →</button>
+            </div>
+
+            <!-- 底部上一題 / 下一題 / 交卷按鈕 -->
+            <div class="flex items-center justify-between gap-3 pt-2">
+                <button id="btnPrevQ" onclick="prevQuestion()" class="btn-touch px-4 py-3 rounded-xl border-2 border-slate-200 bg-white hover:bg-slate-50 text-slate-700 font-bold text-sm sm:text-base disabled:opacity-40">
+                    ← 上一題
+                </button>
+                <div class="flex items-center gap-2">
+                    <button id="btnNextQ" onclick="nextQuestion()" class="btn-touch px-5 py-3 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-sm sm:text-base shadow-sm">
+                        下一題 →
+                    </button>
+                    <button id="btnSubmitQuiz" onclick="submitQuiz()" class="btn-touch hidden px-6 py-3 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-black text-sm sm:text-base shadow-md">
+                        ✅ 交卷並上傳成績
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 階段 3：成績單與逐題解析檢討 -->
+        <div id="quizResultCard" class="hidden flex flex-col gap-4">
+            <!-- 總分與上傳狀態卡 -->
+            <div class="bg-white/95 rounded-3xl shadow-lg border border-slate-200 p-6 sm:p-8 text-center">
+                <div id="resultTrophy" class="text-5xl mb-2">🏆</div>
+                <div class="text-sm font-bold text-slate-500">
+                    班級：<span id="resClass" class="text-slate-800"></span> ｜ 學號：<span id="resSeat" class="text-slate-800"></span>
+                </div>
+                <div class="mt-3 flex items-baseline justify-center gap-2">
+                    <span class="text-5xl sm:text-6xl font-black text-teal-600" id="resScore">100</span>
+                    <span class="text-xl font-bold text-slate-500">分</span>
+                </div>
+                <p id="resComment" class="mt-2 text-base sm:text-lg font-bold text-slate-700">太棒了！你是出色的健康小醫生！</p>
+
+                <!-- Google Sheet 上傳狀態通知區塊 -->
+                <div id="uploadStatusBox" class="mt-5 max-w-xl mx-auto p-3.5 rounded-2xl border text-sm font-bold flex flex-col sm:flex-row items-center justify-center gap-2 bg-sky-50 border-sky-200 text-sky-800">
+                    <span id="uploadStatusText">⏳ 正在將成績傳送至老師的 Google Sheet...</span>
+                </div>
+
+                <!-- 操作按鈕列 -->
+                <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+                    <button onclick="downloadCSVResult()" class="btn-touch px-4 py-2.5 rounded-xl border-2 border-slate-300 bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm flex items-center gap-1.5">
+                        <span>📥</span> 下載成績單 (CSV)
+                    </button>
+                    <button onclick="retryQuiz()" class="btn-touch px-4 py-2.5 rounded-xl border-2 border-teal-200 bg-teal-50 hover:bg-teal-100 text-teal-700 font-bold text-sm flex items-center gap-1.5">
+                        <span>🔄</span> 重新測驗
+                    </button>
+                    <button onclick="switchTab('lab')" class="btn-touch px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-sm shadow-sm flex items-center gap-1.5">
+                        <span>🩺</span> 返回小小醫生診症室
+                    </button>
+                </div>
+            </div>
+
+            <!-- 逐題解析檢討清單 -->
+            <div class="bg-white/95 rounded-3xl shadow-md border border-slate-200 p-5 sm:p-7">
+                <h3 class="text-lg sm:text-xl font-black text-slate-800 mb-4 flex items-center gap-2">
+                    <span>📖</span> 逐題健康小知識解析與檢討
+                </h3>
+                <div id="reviewListContainer" class="space-y-4">
+                    <!-- 由 JS 動態產生 10 題檢討卡片 -->
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- 頁尾聲明 -->
+    <footer class="mt-auto w-full border-t border-teal-200/80 bg-white/80 backdrop-blur-sm py-3 px-4 text-center">
+        <p class="text-xs sm:text-sm font-medium text-slate-500">
+            聲明：本網站由文學勤老師設計，只作教學用途，請勿外傳及分享。
+        </p>
+    </footer>
+
+    <!-- 彈窗 1：每 15 次互動按鈕點擊提示前往測試評估區域 -->
+    <div id="quizPromptModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target === this) closeQuizPromptModal()">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-7 border border-slate-200 text-center relative">
+            <button onclick="closeQuizPromptModal()" aria-label="關閉提示窗" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 font-black flex items-center justify-center transition">✕</button>
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-amber-100 text-amber-600 text-3xl mb-3 shadow-inner">
+                🎉
+            </div>
+            <div class="inline-block px-3 py-1 rounded-full bg-teal-50 text-teal-700 text-xs font-black mb-2">
+                已累積 <span id="quizPromptCountText">15</span> 次診症互動！
+            </div>
+            <h3 class="text-xl font-black text-slate-800">要去挑戰測試評估嗎？</h3>
+            <p id="quizPromptMessage" class="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
+                你已經非常認真地替小病人檢查和配對護理方法囉！現在要不要前往「課後小測驗 (10題)」測試一下你的健康小知識？
+            </p>
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <button id="btnContinueLab" onclick="closeQuizPromptModal()" class="btn-touch flex-1 py-3 px-4 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm sm:text-base">
+                    🩺 繼續診症體驗
+                </button>
+                <button id="btnGoToQuiz" onclick="goToQuizFromPrompt()" class="btn-touch flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white font-black text-sm sm:text-base shadow-md">
+                    📝 前往測試評估
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 彈窗 2：關閉網頁前的評估提醒 -->
+    <div id="exitReminderModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target === this) closeExitReminderModal()">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-md w-full p-6 sm:p-7 border border-slate-200 text-center relative">
+            <button onclick="closeExitReminderModal()" aria-label="關閉提醒" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 font-black flex items-center justify-center transition">✕</button>
+            <div id="exitReminderIcon" class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-sky-100 text-sky-600 text-3xl mb-3 shadow-inner">
+                📋
+            </div>
+            <h3 id="exitReminderTitle" class="text-xl font-black text-slate-800">離開前小提醒：是否已完成測驗評估？</h3>
+            <p id="exitReminderDesc" class="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
+                你似乎還沒有完成「課後小測驗 (10題)」評估喔！建議完成測驗並上傳成績後再關閉網頁。
+            </p>
+            <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                <button onclick="closeExitReminderModal()" class="btn-touch flex-1 py-3 px-4 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm sm:text-base">
+                    留在目前頁面
+                </button>
+                <button id="exitReminderQuizBtn" onclick="goToQuizFromExitReminder()" class="btn-touch flex-1 py-3 px-4 rounded-xl bg-gradient-to-r from-emerald-500 to-teal-600 hover:from-emerald-600 hover:to-teal-700 text-white font-black text-sm sm:text-base shadow-md">
+                    📝 前往測驗評估
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 彈窗 0：第一身醫生三項檢查工具專屬「身體病徵診斷報告」提示窗 -->
+    <div id="examReportModal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-[2px] flex items-center justify-center p-3 sm:p-4" onclick="if(event.target === this) closeExamReportModal()">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto border-2 border-teal-200 p-5 sm:p-6 relative">
+            <button onclick="closeExamReportModal()" aria-label="關閉診斷報告" class="absolute top-3.5 right-3.5 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-500 font-black flex items-center justify-center transition">✕</button>
+
+            <!-- 頂部：工具與小病人標題列 -->
+            <div class="flex items-center gap-3 pr-8 pb-3.5 border-b border-slate-100">
+                <div class="w-14 h-14 rounded-2xl bg-teal-50 border border-teal-200 p-1.5 flex items-center justify-center shrink-0">
+                    <img id="examModalToolImg" src="./assets/tool_thermometer.png" alt="檢查工具" class="w-full h-full object-contain">
+                </div>
+                <div class="min-w-0 flex-1">
+                    <div class="flex flex-wrap items-center gap-1.5 mb-0.5">
+                        <span id="examModalToolBadge" class="text-[11px] font-black px-2 py-0.5 rounded-full bg-teal-100 text-teal-800">額溫槍探熱報告</span>
+                        <span id="examModalContagionBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200">傳染病</span>
+                    </div>
+                    <h3 id="examModalTitle" class="text-lg sm:text-xl font-black text-slate-800 truncate">小病人：傷風／流行性感冒</h3>
+                </div>
+            </div>
+
+            <!-- 中間：結構化身體病徵卡片（體溫 / 心跳呼吸 / 皮膚與微觀情況） -->
+            <div id="examModalBody" class="mt-4 space-y-3 text-sm">
+                <!-- 由 JS 依疾病與所選工具動態填入 -->
+            </div>
+
+            <!-- 底部：快速切換另外兩項工具 ＋ 關閉按鈕 -->
+            <div class="mt-5 pt-3.5 border-t border-slate-100 flex flex-col gap-2.5">
+                <div class="flex items-center justify-between gap-1.5">
+                    <span class="text-xs font-bold text-slate-400 shrink-0">切換檢查：</span>
+                    <div class="flex items-center gap-1.5 flex-1 justify-end">
+                        <button type="button" id="examTab_head" onclick="switchExamReportTool('head')" class="btn-touch px-2.5 py-1.5 rounded-lg border text-xs font-bold transition">🌡️ 探熱</button>
+                        <button type="button" id="examTab_face" onclick="switchExamReportTool('face')" class="btn-touch px-2.5 py-1.5 rounded-lg border text-xs font-bold transition">🩺 聽診</button>
+                        <button type="button" id="examTab_hands" onclick="switchExamReportTool('hands')" class="btn-touch px-2.5 py-1.5 rounded-lg border text-xs font-bold transition">🔍 細看</button>
+                    </div>
+                </div>
+                <button type="button" id="btnCloseExamModal" onclick="closeExamReportModal()" class="btn-touch w-full py-2.5 px-4 rounded-xl bg-gradient-to-r from-teal-600 to-cyan-600 hover:from-teal-700 hover:to-cyan-700 text-white font-black text-sm sm:text-base shadow-sm">
+                    ✅ 明白了，繼續為小病人護理
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 教師設定彈窗 (含密碼 ricci2627 保護 + Google Apps Script 設定) -->
+    <div id="teacherModal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target === this) closeTeacherModal()">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-7 border border-slate-200">
+            <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+                <div class="flex items-center gap-2">
+                    <span class="text-2xl">⚙️</span>
+                    <h3 class="text-lg sm:text-xl font-black text-slate-800">教師設定：連結 Google Sheet 自動收成績</h3>
+                </div>
+                <button onclick="closeTeacherModal()" aria-label="關閉教師設定" class="w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 font-black flex items-center justify-center">✕</button>
+            </div>
+
+            <!-- 密碼驗證畫面（預設鎖定，防學生誤觸） -->
+            <div id="teacherAuthView" class="py-6 max-w-sm mx-auto text-center">
+                <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-teal-100 text-teal-600 text-3xl mb-3 shadow-inner">
+                    🔒
+                </div>
+                <h4 class="text-xl font-black text-slate-800">教師專區密碼驗證</h4>
+                <p class="text-sm text-slate-500 mt-1">為避免學生誤觸設定，請輸入教師密碼後進入。</p>
+
+                <form id="teacherPasswordForm" onsubmit="verifyTeacherPassword(event)" class="mt-5 space-y-3 text-left">
+                    <div class="relative">
+                        <label for="teacherPwdInput" class="sr-only">教師密碼</label>
+                        <input type="password" id="teacherPwdInput" autocomplete="off" placeholder="請輸入教師密碼"
+                            oninput="clearTeacherPwdError()"
+                            class="w-full px-4 py-3 pr-12 rounded-xl border-2 border-slate-200 focus:border-teal-500 focus:outline-none text-base font-bold text-slate-800 bg-slate-50 focus:bg-white transition">
+                        <button type="button" id="btnTogglePwdVis" onclick="toggleTeacherPwdVisibility()" title="顯示或隱藏密碼"
+                            class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 text-lg px-1">
+                            👁️
+                        </button>
+                    </div>
+                    <p id="teacherPwdError" class="hidden text-xs sm:text-sm font-bold text-red-600 bg-red-50 px-3 py-2 rounded-xl border border-red-200">
+                        ❌ 密碼錯誤，請重新輸入！
+                    </p>
+                    <div class="flex gap-2.5 pt-1">
+                        <button type="button" onclick="closeTeacherModal()" class="btn-touch flex-1 py-2.5 px-4 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-slate-100 text-slate-700 font-bold text-sm">
+                            取消
+                        </button>
+                        <button type="submit" id="btnUnlockTeacher" class="btn-touch flex-1 py-2.5 px-4 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-black text-sm shadow-sm">
+                            🔓 確認進入
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- 驗證通過後顯示的教師設定內容 -->
+            <div id="teacherSettingsView" class="hidden mt-4 space-y-4 text-sm text-slate-600">
+                <div>
+                    <label for="gasUrlInput" class="block font-black text-slate-800 mb-1">貼上 Google Apps Script 網頁應用程式網址 (Web App URL)：</label>
+                    <input type="url" id="gasUrlInput" placeholder="https://script.google.com/macros/s/AKfycb.../exec"
+                        class="w-full px-3.5 py-2.5 rounded-xl border-2 border-slate-200 focus:border-teal-500 focus:outline-none text-xs sm:text-sm font-mono text-slate-800">
+                    <div class="mt-2 flex flex-wrap gap-2">
+                        <button onclick="saveGasUrl()" class="btn-touch px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-xs sm:text-sm">
+                            💾 儲存設定
+                        </button>
+                        <button onclick="copyShareLink()" class="btn-touch px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs sm:text-sm">
+                            🔗 複製「免設定學生專用網址」
+                        </button>
+                        <button onclick="clearGasUrl()" class="btn-touch px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-bold text-xs sm:text-sm">
+                            清除網址
+                        </button>
+                    </div>
+                    <p id="teacherModalToast" class="hidden mt-2 text-xs font-bold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-lg border border-emerald-200"></p>
+                </div>
+
+                <!-- 4 步驟教學 -->
+                <div class="bg-teal-50/80 rounded-2xl p-4 border border-teal-100 space-y-2">
+                    <div class="font-black text-teal-900">📋 老師 4 步驟快速建立雲端成績單：</div>
+                    <ol class="list-decimal list-inside space-y-1 text-xs sm:text-sm text-slate-700">
+                        <li>新增一個 <strong>Google 試算表 (Google Sheet)</strong>，點擊上方選單「擴充功能」➔「Apps Script」。</li>
+                        <li>刪除原本程式碼，貼上下方的接收程式碼並按儲存（💾）。</li>
+                        <li>點擊右上角「部署」➔「新增部署」，類型選「網頁應用程式」，執行身分選「我」，誰可以存取選「<strong>所有人</strong>」。</li>
+                        <li>複製產生的 <code class="bg-white px-1 rounded border">/exec</code> 網址貼到上方儲存，再按「<strong>複製免設定學生專用網址</strong>」傳給學生即可！</li>
+                    </ol>
+                </div>
+
+                <!-- Google Apps Script 程式碼區塊 -->
+                <div>
+                    <div class="flex items-center justify-between mb-1">
+                        <span class="font-black text-slate-800 text-xs sm:text-sm">Google Apps Script 接收程式碼：</span>
+                        <button onclick="copyGasCode()" class="px-3 py-1 rounded-lg bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold">
+                            📋 一鍵複製程式碼
+                        </button>
+                    </div>
+                    <textarea id="gasCodeBlock" readonly rows="8" class="w-full p-3 rounded-xl bg-slate-900 text-emerald-300 font-mono text-xs leading-relaxed focus:outline-none">function doPost(e) {
+  var sheet = SpreadsheetApp.getActiveSpreadsheet().getActiveSheet();
+  if (sheet.getLastRow() === 0) {
+    sheet.appendRow(["提交時間", "班級", "學號", "總分", "答對題數", "Q1", "Q2", "Q3", "Q4", "Q5", "Q6", "Q7", "Q8", "Q9", "Q10"]);
+  }
+  var data = JSON.parse(e.postData.contents);
+  var row = [
+    new Date().toLocaleString("zh-TW", {timeZone: "Asia/Taipei"}),
+    data.studentClass,
+    data.studentSeat,
+    data.score,
+    data.correctCount + " / 10"
+  ].concat(data.answersSummary || []);
+  sheet.appendRow(row);
+  return ContentService.createTextOutput(JSON.stringify({status: "success"}))
+    .setMimeType(ContentService.MimeType.JSON);
+}</textarea>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /**
+         * 小三科學互動診症室：兒童常患的疾病
+         * 核心互動模擬與 Canvas 繪圖引擎（香港小學常識／科學科用語）
+         */
+        const canvas = document.getElementById('simCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // 五大兒童常見疾病資料庫
+        const DISEASES = {
+            flu: {
+                id: 'flu',
+                name: '傷風／流行性感冒',
+                shortName: '傷風／流感',
+                icon: '🤧',
+                isContagious: true,
+                transmission: '飛沫傳播',
+                baseTemp: 38.8,
+                targetTempCared: 37.0,
+                badgeText: '⚠️ 傳染病｜飛沫傳播',
+                contagionText: '傳染病（經咳嗽／打噴嚏飛沫傳播）',
+                recommended: ['mask', 'wash', 'vaccine', 'rest'],
+                summaryTitle: '傷風／流行性感冒：發燒、咳嗽、流鼻水',
+                summaryDesc: '這是由病毒引起的傳染病，會經由咳嗽和打噴嚏噴出的「飛沫」傳染他人。試試點擊下方護理按鈕，看看如何阻擋飛沫和保護自己！',
+                examFeedback: {
+                    head: '🌡️ 探熱結果：38.8°C（發燒）！小病人額頭發熱、覺得疲倦，需要留家多休息和多喝開水。',
+                    face: '🩺 呼吸道檢查：聽到咳嗽聲，亦見流鼻水！打噴嚏時會噴出帶病毒的飛沫，戴口罩能有效阻擋。',
+                    hands: '🔍 雙手與微觀檢查：用手掩口鼻後雙手會沾上病毒，一定要經常用梘液徹底洗手！'
+                },
+                actionFeedback: {
+                    mask: '✅ 做得好！戴上外科口罩能即時阻擋咳嗽與打噴嚏噴出的飛沫，大大減低傳染給同學的機會。',
+                    wash: '✅ 正確！咳嗽或抹鼻水後用梘液和清水徹底洗手，可洗走殘留在手上的病毒。',
+                    vaccine: '✅ 很棒！每年接種季節性流感疫苗能幫助身體產生抗體，有效預防流感及減少嚴重併發症。',
+                    rest: '✅ 正確！生病時應留家休息、多喝開水，避免帶病上學把病毒傳染給其他同學。',
+                    noTouch: '💡 不共用毛巾和水杯也是好習慣！另外別忘了「戴口罩、勤洗手、留家休息、接種流感疫苗」是防範流感的四大重點喔。',
+                    meds: '💡 溫馨提示：一般傷風和流感由「病毒」引起，切勿自行亂服「抗生素」（抗生素對病毒無效），應看醫生並按指示服藥！'
+                }
+            },
+            hfmd: {
+                id: 'hfmd',
+                name: '手足口病',
+                shortName: '手足口病',
+                icon: '🖐️',
+                isContagious: true,
+                transmission: '接觸傳播',
+                baseTemp: 38.2,
+                targetTempCared: 36.9,
+                badgeText: '⚠️ 傳染病｜接觸傳播',
+                contagionText: '傳染病（接觸唾液、水疱液或玩具）',
+                recommended: ['wash', 'rest', 'noTouch'],
+                summaryTitle: '手足口病：手掌、腳底及口腔出現紅疹或小水疱',
+                summaryDesc: '主要透過接觸病人的唾液、水疱液或受污染的玩具傳播。請替小病人配對最關鍵的清潔與防傳染措施！',
+                examFeedback: {
+                    head: '🌡️ 探熱結果：38.2°C（輕微發燒）！口腔內有小潰瘍（口痛），應多喝涼開水並進食軟滑食物。',
+                    face: '🩺 口腔檢查：發現口腔黏膜有小水疱或潰瘍，唾液中帶有腸病毒，不可與他人共用食具！',
+                    hands: '🔍 手腳與玩具檢查：手掌和腳底見到紅疹與小水疱！碰過的積木玩具亦沾有病毒，必須徹底洗手及消毒玩具！'
+                },
+                actionFeedback: {
+                    wash: '✅ 最關鍵一步！經常用梘液徹底洗手（尤其進食前、如廁後），並消毒玩具，能有效切斷手足口病的接觸傳播！',
+                    rest: '✅ 做得好！患上手足口病應留家休息，直至所有水疱乾涸結痂才復課，避免校內爆發。',
+                    noTouch: '✅ 正確！切勿抓破手腳上的水疱，也不要與他人共用毛巾、餐具或未消毒的玩具。',
+                    mask: '💡 戴口罩有助阻擋飛沫，但手足口病最主要是「接觸傳播」，因此「勤用梘液洗手、消毒玩具、留家休息」最關鍵！',
+                    vaccine: '💡 溫馨提示：引致手足口病的腸病毒種類很多，目前香港常規兒童免疫接種計劃未有全面疫苗，所以日常個人衛生最有效！',
+                    meds: '💡 溫馨提示：手足口病目前沒有特效藥，切勿亂服抗生素；應按醫生指示紓緩發燒和口痛，並多喝開水休息。'
+                }
+            },
+            chickenpox: {
+                id: 'chickenpox',
+                name: '水痘',
+                shortName: '水痘',
+                icon: '🔴',
+                isContagious: true,
+                transmission: '飛沫及接觸傳播',
+                baseTemp: 38.5,
+                targetTempCared: 37.0,
+                badgeText: '⚠️ 傳染病｜飛沫及接觸傳播',
+                contagionText: '傳染病（高傳染性：飛沫及水疱液）',
+                recommended: ['vaccine', 'rest', 'noTouch', 'wash'],
+                summaryTitle: '水痘：發燒、全身長出非常發癢的紅疹和水疱',
+                summaryDesc: '水痘傳染性很高，可經空氣飛沫或接觸水疱液傳播。注意小病人覺得很癢，該怎樣正確護理和預防呢？',
+                examFeedback: {
+                    head: '🌡️ 探熱結果：38.5°C（發燒）！額頭和臉部都開始冒出小紅點和透明水疱。',
+                    face: '🩺 皮膚與呼吸道檢查：臉上與身體長出多粒發癢水疱，咳嗽飛沫亦可能帶菌，傳染性很高！',
+                    hands: '🔍 水疱護理檢查：千萬不可以抓破水疱！抓破水疱容易引起細菌感染，還會在皮膚留下疤痕。'
+                },
+                actionFeedback: {
+                    vaccine: '✅ 太棒了！接種「水痘疫苗」是最有效的預防方法，可大大減低感染機會及減輕水疱症狀。',
+                    rest: '✅ 正確！患水痘必須留家隔離休息，直至所有水疱完全結痂脫落才可回校上課。',
+                    noTouch: '✅ 非常重要！切勿抓破發癢的水疱（以免細菌感染或留疤），並保持雙手潔淨及剪短指甲。',
+                    wash: '✅ 做得好！接觸身體或物品後勤用梘液洗手，保持皮膚清潔乾爽。',
+                    mask: '💡 戴口罩也有助減少飛沫散播，而預防水痘與避免留疤的核心在於「接種疫苗、留家隔離至結痂、切勿抓破水疱」！',
+                    meds: '💡 溫馨提示：水痘很癢時可按醫生指示使用止癢藥水，切勿自行塗抹不明藥膏或亂服成藥！'
+                }
+            },
+            pinkeye: {
+                id: 'pinkeye',
+                name: '紅眼症（急性結膜炎）',
+                shortName: '紅眼症',
+                icon: '👁️',
+                isContagious: true,
+                transmission: '接觸傳播',
+                baseTemp: 36.8,
+                targetTempCared: 36.8,
+                badgeText: '⚠️ 傳染病｜接觸傳播',
+                contagionText: '傳染病（接觸眼部分泌物或共用毛巾）',
+                recommended: ['wash', 'noTouch', 'rest'],
+                summaryTitle: '紅眼症：雙眼發紅、發癢、流眼水及眼膠增多',
+                summaryDesc: '小病人沒有發燒，但眼睛紅紅的很想用手揉！紅眼症會經由沾有眼部分泌物的雙手或毛巾傳染，快幫他正確護理吧！',
+                examFeedback: {
+                    head: '🌡️ 探熱結果：36.8°C（體溫正常）！紅眼症通常不會發高燒，主要不適集中在眼睛。',
+                    face: '🩺 眼部放大檢查：眼白佈滿紅血絲，並有眼水及黃白色眼膠（分泌物），千萬不要用手揉眼睛！',
+                    hands: '🔍 雙手與毛巾檢查：若用手揉眼再碰門把或共用毛巾，就會把病菌傳給別人！要勤洗手並各自使用獨立毛巾。'
+                },
+                actionFeedback: {
+                    wash: '✅ 正確！接觸眼部前後務必用梘液徹底洗手，防止病菌經雙手傳到另一隻眼或傳染他人。',
+                    noTouch: '✅ 最重要一步！切勿揉眼睛，也不可與家人同學共用毛巾、眼藥水或面盆！',
+                    rest: '✅ 做得好！患上紅眼症應看醫生並留家休息，痊癒前暫停去泳池游泳，免得傳染別人。',
+                    mask: '💡 小知識：紅眼症主要是透過「接觸眼部分泌物」傳播，而非飛沫，因此「不揉眼、不共用毛巾、勤洗手」才是關鍵！',
+                    vaccine: '💡 小知識：紅眼症目前沒有預防疫苗，養成「勤洗手、不揉眼、不共用毛巾」的衛生習慣就是最好的保護！',
+                    meds: '💡 溫馨提示：請看醫生並按指示滴用個人專用的處方眼藥水，切勿與別人共用眼藥水或自行買藥亂滴！'
+                }
+            },
+            asthma: {
+                id: 'asthma',
+                name: '哮喘',
+                shortName: '哮喘',
+                icon: '🫁',
+                isContagious: false,
+                transmission: '非傳染病（過敏／氣管收窄）',
+                baseTemp: 36.7,
+                targetTempCared: 36.7,
+                badgeText: '💙 非傳染病｜不會傳染給他人',
+                contagionText: '非傳染病（由塵蟎／二手煙等致敏原誘發）',
+                recommended: ['meds'],
+                summaryTitle: '哮喘（非傳染病）：氣管過敏收窄、呼吸急促與喘鳴',
+                summaryDesc: '特別注意！哮喘是「非傳染病」，絕對不會傳染給同學！看看右側「氣管放大鏡」，找出令小病人呼吸回復暢順的正確方法！',
+                examFeedback: {
+                    head: '🌡️ 探熱結果：36.7°C（體溫正常）！哮喘不是病菌感染，所以通常不會發燒，也不會傳染別人。',
+                    face: '🩺 聽診器檢查：聽到呼吸急促和輕微「咻咻」喘鳴聲！這是氣管遇上塵蟎或二手煙後收窄所致。',
+                    hands: '🔍 氣管放大鏡檢查：空氣中的塵蟎、花粉或二手煙會刺激氣管收窄。遠離致敏原並按醫囑使用吸入劑，氣管就會舒張！'
+                },
+                actionFeedback: {
+                    meds: '✅ 完全正確！保持家居清潔以遠離塵蟎、花粉及二手煙，並在發作或日常按醫生指示使用處方氣管舒張吸入劑，能讓氣管重新暢通！',
+                    rest: '💡 重要觀念辨析：哮喘是「非傳染病」，不會傳染給同學！不需要隔離喔，發作時坐下保持冷靜並按醫囑用藥即可，平日控制良好也能正常上學和適當運動。',
+                    mask: '💡 觀念小提示：哮喘不會經飛沫傳染給別人！不過在空氣混濁或天氣寒冷時戴口罩，有時可減少吸入冷空氣或灰塵刺激，但最核心仍是「遠離致敏原及按醫囑用藥」。',
+                    vaccine: '💡 觀念小提示：哮喘不是傳染病，沒有「哮喘疫苗」喔！（但哮喘小朋友按醫囑接種流感疫苗有助減少感冒誘發哮喘。）',
+                    wash: '💡 勤洗手是很好的日常衛生習慣，能預防感冒（因為傷風有時會誘發哮喘），而處理哮喘最直接的方法是「遠離致敏原及按醫生指示用藥」！',
+                    noTouch: '💡 觀念小提示：哮喘不會經接觸傳染，可以放心和患哮喘的同學一起玩耍和做朋友！最關鍵是「遠離致敏原及按醫囑用藥」。'
+                }
+            }
+        };
+
+        // 實驗室狀態管理
+        const state = {
+            diseaseId: 'flu',
+            actions: {
+                mask: false,
+                wash: false,
+                vaccine: false,
+                rest: false,
+                noTouch: false,
+                meds: false
+            },
+            showGerms: true,
+            showLabels: false,
+            displayTemp: 38.8,
+            careScore: 0,
+            airwayOpen: 0.35,      // 哮喘氣管舒張度 (0.35 收窄 -> 1.0 暢通)
+            scanEffect: null,      // { zone, x, y, timer } 點擊檢查時的動畫波紋
+            lastFeedbackText: '',  // 最近一次點擊操作或檢查的回饋文字
+            lastFeedbackType: 'info', // 'info' | 'good' | 'hint'
+            time: 0
+        };
+
+        // 浮動微粒陣列（飛沫／接觸病毒／致敏原／潔淨泡泡）
+        let particles = [];
+        let bubbles = [];
+
+        // 預載自訂手繪風格小病人圖示（統一藍色衣服＋依每張圖實際口鼻位置精準對齊口罩）
+        const PATIENT_SPRITE_META = {
+            flu:        { src: './assets/patient_flu.png?v=blue2',        heightScale: 1.18, xOffset: -10, maskX: 0.565, maskY: 0.595, maskW: 0.30 },
+            hfmd:       { src: './assets/patient_hfmd.png?v=blue2',       heightScale: 1.00, xOffset: 0,   maskX: 0.485, maskY: 0.515, maskW: 0.28 },
+            chickenpox: { src: './assets/patient_chickenpox.png?v=blue2', heightScale: 1.00, xOffset: 0,   maskX: 0.500, maskY: 0.515, maskW: 0.28 },
+            pinkeye:    { src: './assets/patient_pinkeye.png?v=blue2',    heightScale: 1.03, xOffset: -4,  maskX: 0.555, maskY: 0.515, maskW: 0.34 },
+            asthma:     { src: './assets/patient_asthma.png?v=blue2',     heightScale: 1.03, xOffset: -6,  maskX: 0.565, maskY: 0.525, maskW: 0.33 },
+            healthy:    { src: './assets/patient_healthy.png?v=blue2',    heightScale: 1.06, xOffset: -8,  maskX: 0.535, maskY: 0.515, maskW: 0.28 }
+        };
+        const patientSprites = {};
+        Object.keys(PATIENT_SPRITE_META).forEach(key => {
+            const img = new Image();
+            img.src = PATIENT_SPRITE_META[key].src;
+            patientSprites[key] = img;
+        });
+
+        // 預載第一身醫生視角診症室背景、前景木桌與醫生手持檢查工具（一致無邊框日式扁平畫風）
+        const clinicAssets = {
+            bg: new Image(),
+            deskFg: new Image(),
+            thermometer: new Image(),
+            stethoscope: new Image(),
+            magnifier: new Image(),
+            clipboard: new Image()
+        };
+        clinicAssets.bg.src = './assets/clinic_pov_bg.jpg?v=pov1';
+        clinicAssets.deskFg.src = './assets/clinic_desk_fg.png?v=pov1';
+        clinicAssets.thermometer.src = './assets/tool_thermometer.png?v=pov1';
+        clinicAssets.stethoscope.src = './assets/tool_stethoscope.png?v=pov1';
+        clinicAssets.magnifier.src = './assets/tool_magnifier.png?v=pov1';
+        clinicAssets.clipboard.src = './assets/tool_clipboard.png?v=pov1';
+
+        // 第一身醫生工具動畫狀態
+        state.activeTool = null; // { zone: 'head'|'face'|'hands', elapsed: 0, duration: 3.4 }
+
+        // 計算自適應電腦／iPad／手機的統一診症室座標與比例
+        function getClinicLayout(w, h) {
+            const isMobile = w < 560;
+            const isTablet = w >= 560 && w < 900;
+            const deskTopY = h * (isMobile ? 0.77 : 0.78);
+            const px = isMobile ? w * 0.31 : (isTablet ? w * 0.38 : w * 0.41);
+            const baseHeight = isMobile
+                ? Math.min(160, h * 0.40, w * 0.44)
+                : (isTablet ? Math.min(200, h * 0.46) : Math.min(222, h * 0.48));
+            const magCx = isMobile ? w * 0.80 : (isTablet ? w * 0.77 : w * 0.79);
+            const magCy = isMobile ? h * 0.46 : h * 0.48;
+            const magR = isMobile
+                ? Math.min(w * 0.165, h * 0.155, 58)
+                : (isTablet ? Math.min(w * 0.15, h * 0.21, 84) : Math.min(w * 0.145, h * 0.23, 98));
+            return { isMobile, isTablet, deskTopY, px, baseHeight, magCx, magCy, magR };
+        }
+
+        // 三項第一身醫生檢查工具對應五大疾病的詳細身體病徵診斷資料
+        const EXAM_TOOL_META = {
+            head:  { badge: '🌡️ 額溫槍探熱報告',     img: './assets/tool_thermometer.png?v=pov1' },
+            face:  { badge: '🩺 聽診器心肺呼吸報告', img: './assets/tool_stethoscope.png?v=pov1' },
+            hands: { badge: '🔍 放大鏡皮膚與病徵報告', img: './assets/tool_magnifier.png?v=pov1' }
+        };
+
+        const EXAM_REPORTS = {
+            flu: {
+                head: {
+                    cards: [
+                        { icon: '🌡️', label: '體溫量度', value: '38.8°C（發燒 ⚠️）', caredValue: '37.0°C（體溫回穩 ✅）', tone: 'rose' },
+                        { icon: '🧠', label: '頭部與精神狀態', value: '額頭發熱、感到疲倦乏力、輕微頭痛及偶爾發冷。', caredValue: '多喝開水與留家休息後，精神明顯好轉！', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '發燒是身體對抗病毒的反應，應多休息、多喝開水，切勿帶病上學。', tone: 'teal' }
+                    ]
+                },
+                face: {
+                    cards: [
+                        { icon: '💓', label: '心跳與呼吸', value: '心跳稍快（約 108 次/分）｜呼吸略急促', caredValue: '心跳平穩（約 88 次/分）｜呼吸順暢 ✅', tone: 'rose' },
+                        { icon: '🫁', label: '呼吸道與喉嚨聽診', value: '聽到明顯咳嗽與鼻塞聲，流鼻水及喉嚨發紅，打噴嚏時會噴出帶病毒的飛沫。', caredValue: '戴上外科口罩已有效阻擋飛沫向外散播！', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '傷風與流感主要經「飛沫傳播」，戴口罩與掩著口鼻打噴嚏非常重要。', tone: 'teal' }
+                    ]
+                },
+                hands: {
+                    cards: [
+                        { icon: '🖐️', label: '身體皮膚外觀', value: '雙手與全身皮膚沒有紅疹或水疱，臉頰因發燒略為泛紅。', caredValue: '臉色恢復紅潤自然，皮膚狀況良好。', tone: 'sky' },
+                        { icon: '🦠', label: '雙手與微觀觀察', value: '用手抹鼻水或掩口咳嗽後，雙手表面沾有流感病毒！', caredValue: '以梘液徹底洗手後，雙手潔淨無殘留病毒 ✅', tone: 'rose' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '切勿自行亂服抗生素（抗生素對病毒無效），應勤洗手及每年接種流感疫苗。', tone: 'teal' }
+                    ]
+                }
+            },
+            hfmd: {
+                head: {
+                    cards: [
+                        { icon: '🌡️', label: '體溫量度', value: '38.2°C（輕微發燒 ⚠️）', caredValue: '36.9°C（體溫正常 ✅）', tone: 'rose' },
+                        { icon: '🧠', label: '精神與食慾狀況', value: '微燒且因口腔內有小潰瘍感到口痛，食慾下降、不想進食熱燙食物。', caredValue: '留家休養與補充足夠涼開水後，狀況穩定。', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '手足口病多伴有發燒與口痛，應進食軟滑清涼食物並留家休息。', tone: 'teal' }
+                    ]
+                },
+                face: {
+                    cards: [
+                        { icon: '💓', label: '心跳與呼吸', value: '心跳略快（約 102 次/分）｜肺部呼吸聲清晰正常', caredValue: '心跳平穩（約 86 次/分）｜呼吸正常 ✅', tone: 'sky' },
+                        { icon: '👄', label: '口腔與喉嚨觀察', value: '舌頭、牙肉及口腔內頰出現數粒紅色小水疱與潰瘍，唾液中帶有腸病毒。', caredValue: '不與他人共用食具水杯，避免唾液交叉感染！', tone: 'rose' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '手足口病主要透過接觸唾液、水疱液與受污染物品傳播。', tone: 'teal' }
+                    ]
+                },
+                hands: {
+                    cards: [
+                        { icon: '🖐️', label: '手掌與腳底皮膚', value: '手掌心、手指縫及腳底出現一粒粒紅色小紅疹和透明小水疱（通常不太癢）。', caredValue: '妥善保護沒有抓破水疱，正等待乾涸結痂。', tone: 'rose' },
+                        { icon: '🧸', label: '雙手與玩具微觀檢查', value: '雙手與剛玩過的積木玩具表面皆偵測到腸病毒！', caredValue: '勤用梘液洗手並清潔消毒玩具，已切斷接觸傳播 ✅', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '進食前與如廁後徹底以梘液洗手，是預防手足口病最關鍵的一步！', tone: 'teal' }
+                    ]
+                }
+            },
+            chickenpox: {
+                head: {
+                    cards: [
+                        { icon: '🌡️', label: '體溫量度', value: '38.5°C（發燒 ⚠️）', caredValue: '37.0°C（體溫回穩 ✅）', tone: 'rose' },
+                        { icon: '🧠', label: '頭部與精神狀態', value: '發熱疲倦，而且頭皮與額頭長出紅疹感到非常痕癢、難以專心。', caredValue: '留家好好休息並止癢護理，不適感大減。', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '水痘傳染性極高，發病期間必須留家隔離至全部水疱結痂脫落。', tone: 'teal' }
+                    ]
+                },
+                face: {
+                    cards: [
+                        { icon: '💓', label: '心跳與呼吸', value: '心跳稍快（約 106 次/分）｜呼吸大致平順', caredValue: '心跳平穩（約 86 次/分）｜呼吸正常 ✅', tone: 'sky' },
+                        { icon: '🫁', label: '呼吸道與傳播觀察', value: '肺部呼吸大致正常，偶有輕微咳嗽；水痘病毒可經空氣飛沫快速傳給未接種疫苗的同學！', caredValue: '留家隔離與接種疫苗已建立強大防護屏障！', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '按衛生署建議接種「水痘疫苗」，是最有效的預防方法。', tone: 'teal' }
+                    ]
+                },
+                hands: {
+                    cards: [
+                        { icon: '🔴', label: '全身與手臂皮膚', value: '額頭、臉頰、手臂及軀幹佈滿非常痕癢的紅疹及透明小水疱（其後會變混濁並結痂）。', caredValue: '水疱保持完整沒有抓破，不會引起細菌感染或留疤 ✅', tone: 'rose' },
+                        { icon: '🦠', label: '水疱液微觀檢查', value: '水疱內的液體含有大量水痘病毒，抓破後極易細菌感染與傳染他人！', caredValue: '已剪短指甲、不抓水疱並勤洗手，有效保護皮膚。', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '緊記「切勿抓破水疱」！痕癢時應按醫生指示塗抹止癢藥水。', tone: 'teal' }
+                    ]
+                }
+            },
+            pinkeye: {
+                head: {
+                    cards: [
+                        { icon: '🌡️', label: '體溫量度', value: '36.8°C（體溫正常 ✅）', caredValue: '36.8°C（體溫正常 ✅）', tone: 'sky' },
+                        { icon: '🧠', label: '頭部與精神狀態', value: '沒有發燒，精神大致正常，但因為雙眼刺癢有異物感而常想用手揉眼。', caredValue: '忍住不揉眼睛並清潔護理後，眼睛舒服多了！', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '紅眼症（急性結膜炎）通常不發燒，重點觀察與護理在眼睛衛生。', tone: 'teal' }
+                    ]
+                },
+                face: {
+                    cards: [
+                        { icon: '💓', label: '心跳與呼吸', value: '心跳平穩（約 88 次/分）｜心肺呼吸完全正常 ✅', caredValue: '心跳與呼吸均完全正常 ✅', tone: 'sky' },
+                        { icon: '👁️', label: '眼部與呼吸道觀察', value: '沒有咳嗽或鼻水，但雙眼明顯畏光流眼水，不適合與同學近距離共用個人物品。', caredValue: '留家休息並暫停游泳，避免在校內傳染同學。', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '紅眼症主要不是飛沫傳播，而是「接觸眼部分泌物」傳播！', tone: 'teal' }
+                    ]
+                },
+                hands: {
+                    cards: [
+                        { icon: '👁️', label: '眼白與皮膚外觀', value: '眼白佈滿紅血絲、眼瞼微腫、眼角有黃白色眼膠（分泌物）；身體皮膚沒有紅疹。', caredValue: '停止揉眼並保持手部潔淨，紅腫情況逐漸消退 ✅', tone: 'rose' },
+                        { icon: '🧴', label: '雙手與毛巾微觀檢查', value: '揉眼後雙手與共用毛巾沾滿結膜炎病菌，會傳到另一隻眼或傳染家人！', caredValue: '使用個人專用毛巾加上勤洗手，成功阻斷傳染 ✅', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '切勿揉眼、切勿共用毛巾或眼藥水，並應看醫生按指示滴用個人處方眼藥水。', tone: 'teal' }
+                    ]
+                }
+            },
+            asthma: {
+                head: {
+                    cards: [
+                        { icon: '🌡️', label: '體溫量度', value: '36.7°C（體溫正常 ✅）', caredValue: '36.7°C（體溫正常 ✅）', tone: 'sky' },
+                        { icon: '🧠', label: '頭部與精神狀態', value: '沒有發燒！但因為吸氣較費力，表情顯得有點緊張和疲累。', caredValue: '氣管舒張後呼吸變輕鬆，表情回復開朗平靜 ✅', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '哮喘不是由傳染病菌引起，所以通常不會發燒，也絕對不會傳染別人！', tone: 'teal' }
+                    ]
+                },
+                face: {
+                    cards: [
+                        { icon: '💓', label: '心跳與呼吸', value: '心跳偏快（約 112 次/分）｜呼吸急促、胸口有壓迫感 ⚠️', caredValue: '心跳回復平穩（約 86 次/分）｜呼吸順暢輕鬆 ✅', tone: 'rose' },
+                        { icon: '🫁', label: '胸口聽診聲音', value: '聽診器清楚聽到「咻咻」喘鳴聲（Wheezing）！支氣管受刺激正處於收窄狀態。', caredValue: '喘鳴聲消失！按醫囑使用吸入劑並遠離致敏原後，氣管回復暢通 ✅', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '哮喘發作時應保持冷靜坐下，並按醫生指示使用處方氣管舒張吸入劑。', tone: 'teal' }
+                    ]
+                },
+                hands: {
+                    cards: [
+                        { icon: '🖐️', label: '皮膚與外觀觀察', value: '全身皮膚沒有紅疹或水疱；發作時要特別留意呼吸費力程度及嘴唇有否發紫。', caredValue: '面色紅潤自然，身體外觀一切正常 ✅', tone: 'sky' },
+                        { icon: '💨', label: '空氣微觀檢查', value: '完全沒有傳染性病菌！但空氣中偵測到「塵蟎、花粉及二手煙」等致敏原！', caredValue: '環境潔淨無二手煙與塵蟎，不再刺激氣管 ✅', tone: 'amber' },
+                        { icon: '💡', label: '小小醫生診斷提示', value: '哮喘是「非傳染病」，同學不需要隔離或害怕他，應友善相處並避免製造煙塵。', tone: 'teal' }
+                    ]
+                }
+            }
+        };
+
+        let examReportTimer = null;
+
+        // 第一身醫生檢查觸發（點擊前景工具列或直接點擊小病人皆可呼叫，並彈出病徵診斷提示窗）
+        function examinePatient(zone, clickX = null, clickY = null, immediatePopup = false) {
+            const d = DISEASES[state.diseaseId];
+            const w = canvas.logicalWidth || canvas.width;
+            const h = canvas.logicalHeight || canvas.height;
+            const layout = getClinicLayout(w, h);
+
+            const defaultTargets = {
+                head:  { x: layout.px, y: layout.deskTopY - layout.baseHeight * 0.74 },
+                face:  { x: layout.px, y: layout.deskTopY - layout.baseHeight * 0.38 },
+                hands: { x: layout.px + layout.baseHeight * 0.26, y: layout.deskTopY - layout.baseHeight * 0.26 }
+            };
+            const target = defaultTargets[zone] || defaultTargets.head;
+
+            state.scanEffect = {
+                zone,
+                x: clickX !== null ? clickX : target.x,
+                y: clickY !== null ? clickY : target.y,
+                timer: 1.0
+            };
+            state.activeTool = { zone, elapsed: 0, duration: 3.4 };
+            state.lastFeedbackText = d.examFeedback[zone];
+            state.lastFeedbackType = 'info';
+            updateToolButtonsUI(zone);
+            updateObservationCard();
+
+            // 清除先前的延遲排程，讓第一身醫生手持工具先滑入到位再呈現詳細病徵提示窗
+            if (examReportTimer) {
+                clearTimeout(examReportTimer);
+                examReportTimer = null;
+            }
+            if (immediatePopup) {
+                openExamReportModal(zone);
+            } else {
+                examReportTimer = setTimeout(() => {
+                    examReportTimer = null;
+                    // 若此時剛好彈出 15 次測驗提醒窗，避免雙重彈窗疊加
+                    if (document.getElementById('quizPromptModal').classList.contains('hidden')) {
+                        openExamReportModal(zone);
+                    }
+                }, 460);
+            }
+        }
+
+        function openExamReportModal(zone) {
+            const d = DISEASES[state.diseaseId];
+            const progress = computeCareProgress();
+            const isCared = progress.percent === 100;
+            const toolMeta = EXAM_TOOL_META[zone] || EXAM_TOOL_META.head;
+            const reportData = (EXAM_REPORTS[state.diseaseId] && EXAM_REPORTS[state.diseaseId][zone]) || EXAM_REPORTS.flu.head;
+
+            document.getElementById('examModalToolImg').src = toolMeta.img;
+            document.getElementById('examModalToolBadge').textContent = toolMeta.badge;
+            document.getElementById('examModalTitle').textContent = `小病人：${d.name}`;
+
+            const contBadge = document.getElementById('examModalContagionBadge');
+            contBadge.textContent = d.isContagious ? `⚠️ 傳染病｜${d.transmission}` : '💙 非傳染病｜不會傳染';
+            contBadge.className = d.isContagious
+                ? 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-rose-50 text-rose-700 border border-rose-200'
+                : 'text-[11px] font-bold px-2 py-0.5 rounded-full bg-sky-50 text-sky-700 border border-sky-200';
+
+            const toneStyles = {
+                rose:  'bg-rose-50/80 border-rose-200 text-rose-900',
+                amber: 'bg-amber-50/80 border-amber-200 text-amber-900',
+                sky:   'bg-sky-50/80 border-sky-200 text-sky-900',
+                teal:  'bg-teal-50/80 border-teal-200 text-teal-900'
+            };
+
+            const body = document.getElementById('examModalBody');
+            body.innerHTML = reportData.cards.map(c => {
+                const displayVal = (isCared && c.caredValue) ? c.caredValue : c.value;
+                const style = (isCared && c.caredValue) ? 'bg-emerald-50/85 border-emerald-200 text-emerald-900' : (toneStyles[c.tone] || toneStyles.teal);
+                return `
+                    <div class="p-3.5 rounded-2xl border ${style}">
+                        <div class="text-xs font-black opacity-80 mb-1 flex items-center gap-1.5">
+                            <span class="text-base">${c.icon}</span>
+                            <span>${c.label}</span>
+                        </div>
+                        <div class="text-sm sm:text-[15px] font-bold leading-relaxed">${displayVal}</div>
+                    </div>
+                `;
+            }).join('');
+
+            // 更新彈窗底部三個快速切換按鈕樣式
+            ['head', 'face', 'hands'].forEach(z => {
+                const tab = document.getElementById(`examTab_${z}`);
+                if (!tab) return;
+                tab.className = z === zone
+                    ? 'btn-touch px-2.5 py-1.5 rounded-lg border-2 border-teal-600 bg-teal-50 text-teal-800 text-xs font-black transition'
+                    : 'btn-touch px-2.5 py-1.5 rounded-lg border border-slate-200 bg-slate-50 hover:bg-teal-50 text-slate-600 text-xs font-bold transition';
+            });
+
+            document.getElementById('examReportModal').classList.remove('hidden');
+        }
+
+        function switchExamReportTool(zone) {
+            examinePatient(zone, null, null, true);
+        }
+
+        function closeExamReportModal() {
+            if (examReportTimer) {
+                clearTimeout(examReportTimer);
+                examReportTimer = null;
+            }
+            document.getElementById('examReportModal').classList.add('hidden');
+        }
+
+        function updateToolButtonsUI(activeZone) {
+            ['head', 'face', 'hands'].forEach(z => {
+                const btn = document.getElementById(`btnTool_${z}`);
+                if (!btn) return;
+                if (z === activeZone) {
+                    btn.className = 'btn-touch whitespace-nowrap flex-1 sm:flex-initial bg-teal-50 border-2 border-teal-600 rounded-xl px-2 py-1 sm:px-3.5 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 text-[11px] sm:text-xs font-black text-teal-800 ring-2 ring-teal-300/60 transition';
+                } else {
+                    btn.className = 'btn-touch whitespace-nowrap flex-1 sm:flex-initial bg-white/92 hover:bg-white backdrop-blur-sm border-2 border-amber-200/90 hover:border-teal-500 rounded-xl px-2 py-1 sm:px-3.5 sm:py-1.5 shadow-md flex items-center justify-center gap-1.5 text-[11px] sm:text-xs font-black text-slate-700 transition';
+                }
+            });
+        }
+
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < 24; i++) {
+                particles.push({
+                    x: Math.random(),
+                    y: Math.random(),
+                    vx: (Math.random() - 0.5) * 0.004,
+                    vy: (Math.random() - 0.5) * 0.003,
+                    r: 3 + Math.random() * 4,
+                    phase: Math.random() * Math.PI * 2
+                });
+            }
+            bubbles = [];
+            for (let i = 0; i < 16; i++) {
+                bubbles.push({
+                    x: Math.random(),
+                    y: Math.random(),
+                    r: 3 + Math.random() * 5,
+                    speed: 0.002 + Math.random() * 0.003,
+                    phase: Math.random() * Math.PI * 2
+                });
+            }
+        }
+
+        function resizeCanvas() {
+            const rect = canvas.parentElement.getBoundingClientRect();
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            canvas.width = rect.width * dpr;
+            canvas.height = rect.height * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            canvas.logicalWidth = rect.width;
+            canvas.logicalHeight = rect.height;
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+
+        // 計算目前疾病的正確護理配對進度
+        function computeCareProgress() {
+            const d = DISEASES[state.diseaseId];
+            let matched = 0;
+            d.recommended.forEach(act => {
+                if (state.actions[act]) matched++;
+            });
+            return {
+                matched,
+                total: d.recommended.length,
+                percent: Math.round((matched / d.recommended.length) * 100)
+            };
+        }
+
+        // 選擇疾病情境
+        function selectDisease(id) {
+            if (!DISEASES[id]) return;
+            closeExamReportModal();
+            state.diseaseId = id;
+            Object.keys(state.actions).forEach(k => { state.actions[k] = false; });
+            state.lastFeedbackText = '';
+            state.lastFeedbackType = 'info';
+            state.scanEffect = null;
+            state.activeTool = null;
+            updateToolButtonsUI(null);
+            updateUI();
+        }
+
+        // 切換預防／護理措施
+        function toggleAction(actionKey) {
+            const d = DISEASES[state.diseaseId];
+            state.actions[actionKey] = !state.actions[actionKey];
+
+            if (state.actions[actionKey]) {
+                const isRec = d.recommended.includes(actionKey);
+                state.lastFeedbackText = d.actionFeedback[actionKey];
+                state.lastFeedbackType = isRec ? 'good' : 'hint';
+            } else {
+                state.lastFeedbackText = '';
+                state.lastFeedbackType = 'info';
+            }
+            updateUI();
+        }
+
+        // 切換微觀病菌／致敏原顯示
+        function toggleGerms() {
+            state.showGerms = !state.showGerms;
+            updateUI();
+        }
+
+        // 切換傳染性與傳播途徑標籤顯示
+        function toggleLabels() {
+            state.showLabels = !state.showLabels;
+            updateUI();
+        }
+
+        // 重置診症室
+        function resetExperiment() {
+            closeExamReportModal();
+            Object.keys(state.actions).forEach(k => { state.actions[k] = false; });
+            state.lastFeedbackText = '';
+            state.lastFeedbackType = 'info';
+            state.scanEffect = null;
+            state.activeTool = null;
+            updateToolButtonsUI(null);
+            state.displayTemp = DISEASES[state.diseaseId].baseTemp;
+            updateUI();
+        }
+
+        // 畫布直接點擊檢查（自適應各裝置尺寸：額頭探熱／胸口聽診／雙手與放大鏡）
+        canvas.addEventListener('click', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            const cx = e.clientX - rect.left;
+            const cy = e.clientY - rect.top;
+            const w = rect.width;
+            const h = rect.height;
+            const layout = getClinicLayout(w, h);
+
+            // 略過前景木桌工具列範圍，避免重疊誤觸
+            if (cy > layout.deskTopY + 10) return;
+
+            let zone = null;
+            const patientHalfW = layout.baseHeight * 0.58;
+            if (cx > layout.px - patientHalfW && cx < layout.px + patientHalfW && cy > layout.deskTopY - layout.baseHeight * 1.15 && cy < layout.deskTopY - layout.baseHeight * 0.52) {
+                zone = 'head';
+            } else if (cx > layout.px - patientHalfW && cx < layout.px + patientHalfW && cy >= layout.deskTopY - layout.baseHeight * 0.52 && cy <= layout.deskTopY + 10) {
+                zone = 'face';
+            } else if (cx > w * 0.12 && cx < w * 0.96 && cy > h * 0.18 && cy <= layout.deskTopY + 10) {
+                zone = 'hands';
+            }
+
+            if (zone) {
+                examinePatient(zone, cx, cy);
+            }
+        });
+
+        // 更新按鈕狀態與觀察提示卡
+        function updateUI() {
+            const d = DISEASES[state.diseaseId];
+            const progress = computeCareProgress();
+
+            // 1. 更新疾病按鈕樣式
+            Object.keys(DISEASES).forEach(id => {
+                const btn = document.getElementById(`btnDisease_${id}`);
+                if (!btn) return;
+                const extraSpan = id === 'asthma' ? ' col-span-2 sm:col-span-1 lg:col-span-2 xl:col-span-2' : '';
+                if (state.diseaseId === id) {
+                    const activeColor = id === 'asthma'
+                        ? 'border-sky-600 bg-sky-50 text-sky-800'
+                        : 'border-teal-600 bg-teal-50 text-teal-800';
+                    btn.className = `btn-touch${extraSpan} flex flex-col items-center justify-center p-2 rounded-xl border-2 ${activeColor} font-bold text-xs shadow-sm`;
+                } else {
+                    btn.className = `btn-touch${extraSpan} flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-teal-50/60 text-slate-700 font-bold text-xs`;
+                }
+            });
+
+            // 2. 更新護理與預防按鈕樣式（區分：核心推薦 ✅ vs 溫馨辨析 💡）
+            Object.keys(state.actions).forEach(act => {
+                const btn = document.getElementById(`btnAction_${act}`);
+                if (!btn) return;
+                const isOn = state.actions[act];
+                const isRec = d.recommended.includes(act);
+
+                if (isOn && isRec) {
+                    btn.className = 'btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 font-bold text-xs shadow-sm';
+                } else if (isOn && !isRec) {
+                    btn.className = 'btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-amber-400 bg-amber-50 text-amber-800 font-bold text-xs shadow-sm';
+                } else {
+                    btn.className = 'btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-emerald-50/50 text-slate-700 font-bold text-xs';
+                }
+            });
+
+            // 更新已配對膠囊
+            const pill = document.getElementById('matchedCountPill');
+            pill.textContent = `已配對 ${progress.matched} / ${progress.total}`;
+            pill.className = progress.percent === 100
+                ? 'text-[11px] font-black px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 shrink-0'
+                : 'text-[11px] font-black px-2 py-0.5 rounded-full bg-teal-100 text-teal-800 shrink-0';
+
+            // 3. 更新課堂輔助開關按鈕
+            const btnGerms = document.getElementById('btnToggleGerms');
+            btnGerms.innerHTML = state.showGerms ? '<span>🦠</span> 微觀病菌：開' : '<span>🦠</span> 微觀病菌：關';
+            btnGerms.className = state.showGerms
+                ? 'btn-touch py-2 px-2 rounded-xl border-2 border-emerald-500 bg-emerald-50 text-emerald-800 font-bold text-xs flex items-center justify-center gap-1'
+                : 'btn-touch py-2 px-2 rounded-xl border-2 border-slate-200 bg-slate-50 text-slate-600 font-bold text-xs flex items-center justify-center gap-1';
+
+            const btnLabels = document.getElementById('btnToggleLabels');
+            btnLabels.innerHTML = state.showLabels ? '<span>🏷️</span> 傳播標籤：開' : '<span>🏷️</span> 傳播標籤：關';
+            btnLabels.className = state.showLabels
+                ? 'btn-touch py-2 px-2 rounded-xl border-2 border-purple-500 bg-purple-50 text-purple-800 font-bold text-xs flex items-center justify-center gap-1'
+                : 'btn-touch py-2 px-2 rounded-xl border-2 border-slate-200 bg-slate-50 text-slate-600 font-bold text-xs flex items-center justify-center gap-1';
+
+            // 同步更新畫布頂部標籤顯示狀態
+            document.getElementById('patientNameTag').textContent = `小病人：${d.shortName}`;
+            updateObservationCard();
+        }
+
+        function updateObservationCard() {
+            const d = DISEASES[state.diseaseId];
+            const progress = computeCareProgress();
+            const card = document.getElementById('observationCard');
+            const icon = document.getElementById('obsIcon');
+            const iconImg = document.getElementById('obsIconImg');
+            const title = document.getElementById('obsTitle');
+            const desc = document.getElementById('obsDesc');
+            const badge = document.getElementById('diseaseStatusBadge');
+
+            const spriteKey = progress.percent === 100 ? 'healthy' : state.diseaseId;
+            if (iconImg && PATIENT_SPRITE_META[spriteKey]) {
+                iconImg.src = PATIENT_SPRITE_META[spriteKey].src;
+                iconImg.alt = progress.percent === 100 ? '康復小病人圖示' : d.shortName;
+            }
+
+            if (progress.percent === 100) {
+                card.className = 'bg-white/95 border-l-8 border-emerald-500 rounded-2xl shadow-sm p-3.5 md:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 transition-all duration-300';
+                icon.className = 'w-12 h-12 sm:w-14 sm:h-14 bg-emerald-50 border border-emerald-200 p-1 rounded-xl shrink-0 flex items-center justify-center overflow-hidden';
+                title.textContent = `🎉 診症完成！已為「${d.name}」配對全部關鍵防護與護理！`;
+                desc.textContent = state.lastFeedbackText || `太棒了！你完全掌握了${d.name}的正確護理和預防方法，試試切換另一位小病人繼續探索吧！`;
+            } else if (state.lastFeedbackType === 'hint' && state.lastFeedbackText) {
+                card.className = 'bg-white/95 border-l-8 border-amber-400 rounded-2xl shadow-sm p-3.5 md:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 transition-all duration-300';
+                icon.className = 'w-12 h-12 sm:w-14 sm:h-14 bg-amber-50 border border-amber-200 p-1 rounded-xl shrink-0 flex items-center justify-center overflow-hidden';
+                title.textContent = `${d.name}：小小醫生思考一下！`;
+                desc.textContent = state.lastFeedbackText;
+            } else if (state.lastFeedbackType === 'good' && state.lastFeedbackText) {
+                card.className = 'bg-white/95 border-l-8 border-teal-500 rounded-2xl shadow-sm p-3.5 md:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 transition-all duration-300';
+                icon.className = 'w-12 h-12 sm:w-14 sm:h-14 bg-teal-50 border border-teal-200 p-1 rounded-xl shrink-0 flex items-center justify-center overflow-hidden';
+                title.textContent = `${d.name}：正確配對（已完成 ${progress.percent}%）`;
+                desc.textContent = state.lastFeedbackText;
+            } else {
+                const borderCol = d.isContagious ? 'border-rose-400' : 'border-sky-500';
+                const iconBg = d.isContagious ? 'bg-rose-50 border-rose-200' : 'bg-sky-50 border-sky-200';
+                card.className = `bg-white/95 border-l-8 ${borderCol} rounded-2xl shadow-sm p-3.5 md:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 transition-all duration-300`;
+                icon.className = `w-12 h-12 sm:w-14 sm:h-14 ${iconBg} border p-1 rounded-xl shrink-0 flex items-center justify-center overflow-hidden`;
+                title.textContent = d.summaryTitle;
+                desc.textContent = state.lastFeedbackText || d.summaryDesc;
+            }
+
+            badge.textContent = d.badgeText;
+            badge.className = d.isContagious
+                ? 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-bold bg-rose-50 text-rose-700 border border-rose-200 animate-pulse-soft'
+                : 'inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-sm font-bold bg-sky-50 text-sky-700 border border-sky-200';
+        }
+
+        // 每幀更新物理狀態與 DOM 儀表（嚴格保留 hidden 切換狀態）
+        function updateMeters() {
+            const d = DISEASES[state.diseaseId];
+            const progress = computeCareProgress();
+            const ratio = progress.percent / 100;
+
+            const targetTemp = d.baseTemp - (d.baseTemp - d.targetTempCared) * ratio;
+            state.displayTemp += (targetTemp - state.displayTemp) * 0.06;
+            state.careScore += (progress.percent - state.careScore) * 0.12;
+
+            // 哮喘氣管舒張度動畫
+            const targetAirway = (state.diseaseId === 'asthma' && !state.actions.meds) ? 0.32 : 1.0;
+            state.airwayOpen += (targetAirway - state.airwayOpen) * 0.06;
+
+            // 更新體溫計 DOM
+            const tempEl = document.getElementById('tempText');
+            const tempBar = document.getElementById('tempBar');
+            const roundedTemp = state.displayTemp.toFixed(1);
+            const isFever = state.displayTemp >= 37.5;
+
+            tempEl.textContent = `${roundedTemp}°C`;
+            tempEl.style.color = isFever ? '#E11D48' : '#0D9488';
+            const barPct = Math.max(25, Math.min(100, ((state.displayTemp - 35.5) / 4.0) * 100));
+            tempBar.style.height = `${barPct}%`;
+            tempBar.style.backgroundColor = isFever ? '#F43F5E' : '#14B8A6';
+
+            // 更新防護度進度條
+            const carePct = Math.round(state.careScore);
+            document.getElementById('careScoreText').textContent = `${carePct}%`;
+            document.getElementById('careProgressBar').style.width = `${carePct}%`;
+            document.getElementById('careProgressBar').style.backgroundColor = carePct === 100 ? '#10B981' : (carePct >= 50 ? '#0EA5E9' : '#F59E0B');
+
+            // 更新傳播途徑與風險標籤（保留 hidden class！）
+            const hiddenCls = state.showLabels ? '' : ' hidden';
+            const contagionEl = document.getElementById('contagionLabel');
+            const riskEl = document.getElementById('spreadRiskLabel');
+
+            contagionEl.textContent = d.contagionText;
+            contagionEl.className = (d.isContagious
+                ? 'text-[11px] font-bold text-rose-600'
+                : 'text-[11px] font-bold text-sky-600') + hiddenCls;
+
+            if (!d.isContagious) {
+                riskEl.textContent = '傳染風險：零（不會傳染）';
+                riskEl.className = 'text-[11px] font-bold text-sky-600 mt-0.5' + hiddenCls;
+            } else if (progress.percent === 100) {
+                riskEl.textContent = '傳播風險：極低（防護充足）';
+                riskEl.className = 'text-[11px] font-bold text-emerald-600 mt-0.5' + hiddenCls;
+            } else if (progress.percent >= 50) {
+                riskEl.textContent = '傳播風險：中等（可再加強）';
+                riskEl.className = 'text-[11px] font-bold text-amber-600 mt-0.5' + hiddenCls;
+            } else {
+                riskEl.textContent = '傳播風險：偏高（未做好防護）';
+                riskEl.className = 'text-[11px] font-bold text-rose-600 mt-0.5' + hiddenCls;
+            }
+        }
+
+        // =========================================================================
+        // Canvas 繪圖：第一身醫生視角診症室背景、桌前小病人、前景木桌與第一身手持工具
+        // =========================================================================
+        function drawClinicBackground(w, h) {
+            const layout = getClinicLayout(w, h);
+            const deskTopY = layout.deskTopY;
+
+            // 1. 診症室明亮牆壁與窗戶背景（維持原始比例 cover 裁切，電腦／iPad／手機皆不變形）
+            if (clinicAssets.bg.complete && clinicAssets.bg.naturalWidth > 0) {
+                const srcWallH = 555; // 背景圖中木桌以上的房間範圍
+                const wallScale = Math.max(w / 1280, deskTopY / srcWallH);
+                const drawWallW = 1280 * wallScale;
+                const drawWallH = srcWallH * wallScale;
+                const wallX = (w - drawWallW) / 2;
+                const wallY = deskTopY - drawWallH;
+                ctx.save();
+                ctx.beginPath();
+                ctx.rect(0, 0, w, deskTopY + 2);
+                ctx.clip();
+                ctx.drawImage(clinicAssets.bg, 0, 0, 1280, srcWallH, wallX, wallY, drawWallW, drawWallH);
+                ctx.restore();
+            } else {
+                const wallGrad = ctx.createLinearGradient(0, 0, 0, deskTopY);
+                wallGrad.addColorStop(0, '#D7EEF5');
+                wallGrad.addColorStop(1, '#E2F3EA');
+                ctx.fillStyle = wallGrad;
+                ctx.fillRect(0, 0, w, deskTopY);
+            }
+
+            // 若啟動「留家休息」且為傳染病，於小病人後方顯示柔和居家休息光暈框
+            if (state.actions.rest && DISEASES[state.diseaseId].isContagious) {
+                const boxW = Math.min(w * 0.42, layout.baseHeight * 1.45);
+                ctx.save();
+                ctx.fillStyle = 'rgba(16, 185, 129, 0.14)';
+                ctx.beginPath();
+                ctx.roundRect(layout.px - boxW / 2, deskTopY - layout.baseHeight * 1.18, boxW, layout.baseHeight * 1.18, 20);
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(16, 185, 129, 0.50)';
+                ctx.setLineDash([6, 5]);
+                ctx.lineWidth = 2;
+                ctx.stroke();
+                ctx.restore();
+            }
+        }
+
+        // 繪製坐在醫生診症桌對面的小病人（與背景同款無邊框日式扁平風格）
+        function drawPatient(w, h) {
+            const d = DISEASES[state.diseaseId];
+            const progress = computeCareProgress();
+            const isHealthy = progress.percent === 100;
+            const layout = getClinicLayout(w, h);
+            const { px, deskTopY, baseHeight, isMobile } = layout;
+
+            const breathe = Math.sin(state.time * (state.diseaseId === 'asthma' && !state.actions.meds ? 6.5 : 2.6)) * (state.diseaseId === 'asthma' && !state.actions.meds ? 3.2 : 1.4);
+            const scaleRatio = baseHeight / 206;
+
+            // 1. 若接種疫苗（對流感／水痘有效），繪製溫和免疫保護盾光圈
+            if (state.actions.vaccine && (state.diseaseId === 'flu' || state.diseaseId === 'chickenpox')) {
+                const shieldR = baseHeight * 0.62 + Math.sin(state.time * 3) * 3.5;
+                const shieldCy = deskTopY - baseHeight * 0.50;
+                const shieldGrad = ctx.createRadialGradient(px, shieldCy, shieldR * 0.35, px, shieldCy, shieldR);
+                shieldGrad.addColorStop(0, 'rgba(56, 189, 248, 0.04)');
+                shieldGrad.addColorStop(0.75, 'rgba(56, 189, 248, 0.18)');
+                shieldGrad.addColorStop(1, 'rgba(16, 185, 129, 0.34)');
+                ctx.fillStyle = shieldGrad;
+                ctx.beginPath();
+                ctx.arc(px, shieldCy, shieldR, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = 'rgba(14, 165, 233, 0.58)';
+                ctx.lineWidth = 2.4;
+                ctx.stroke();
+            }
+
+            // 2. 繪製小病人半身插圖（腰部自然銜接在前景診症木桌後方）
+            const spriteKey = isHealthy ? 'healthy' : state.diseaseId;
+            const spriteImg = patientSprites[spriteKey];
+            const meta = PATIENT_SPRITE_META[spriteKey];
+            const drawH = baseHeight * meta.heightScale;
+            let drawW = drawH;
+            let drawX = px - drawW / 2 + meta.xOffset * scaleRatio;
+            let drawY = deskTopY + 10 - drawH + breathe * 0.65;
+            let hasSprite = false;
+
+            if (spriteImg && spriteImg.complete && spriteImg.naturalWidth > 0) {
+                const aspect = spriteImg.naturalWidth / spriteImg.naturalHeight;
+                drawW = drawH * aspect;
+                drawX = px - drawW / 2 + meta.xOffset * scaleRatio;
+                drawY = deskTopY + 10 - drawH + breathe * 0.65;
+                ctx.drawImage(spriteImg, drawX, drawY, drawW, drawH);
+                hasSprite = true;
+            }
+
+            // 哮喘未舒張時：胸口輕微喘鳴波動圈
+            if (state.diseaseId === 'asthma' && !state.actions.meds) {
+                ctx.strokeStyle = 'rgba(249, 115, 22, 0.55)';
+                ctx.lineWidth = 2;
+                const waveR = (12 + (state.time * 18) % 16) * scaleRatio;
+                ctx.beginPath();
+                ctx.arc(px + 4 * scaleRatio, deskTopY - baseHeight * 0.24, waveR, 0, Math.PI * 2);
+                ctx.stroke();
+            }
+
+            // === 防護措施視覺化覆蓋 ===
+            // A. 戴上外科口罩（依據每張插圖實際口鼻比例座標精準定位，任何裝置縮放皆不偏移）
+            if (state.actions.mask && hasSprite) {
+                const maskCx = drawX + drawW * meta.maskX;
+                const maskCy = drawY + drawH * meta.maskY;
+                const mw = drawW * meta.maskW;
+                const mh = mw * 0.54;
+                const earSpan = mw * 0.30;
+
+                ctx.strokeStyle = '#38BDF8';
+                ctx.lineWidth = Math.max(1.5, 2 * scaleRatio);
+                ctx.lineCap = 'round';
+                ctx.beginPath();
+                ctx.moveTo(maskCx - mw / 2, maskCy - mh * 0.16);
+                ctx.lineTo(maskCx - mw / 2 - earSpan, maskCy - mh * 0.42);
+                ctx.moveTo(maskCx + mw / 2, maskCy - mh * 0.16);
+                ctx.lineTo(maskCx + mw / 2 + earSpan, maskCy - mh * 0.42);
+                ctx.stroke();
+
+                ctx.fillStyle = '#E0F2FE';
+                ctx.strokeStyle = '#0284C7';
+                ctx.lineWidth = Math.max(1.6, 2.2 * scaleRatio);
+                ctx.beginPath();
+                ctx.roundRect(maskCx - mw / 2, maskCy - mh / 2, mw, mh, mh * 0.32);
+                ctx.fill();
+                ctx.stroke();
+
+                ctx.strokeStyle = '#38BDF8';
+                ctx.lineWidth = Math.max(1.3, 1.7 * scaleRatio);
+                ctx.beginPath();
+                ctx.moveTo(maskCx - mw * 0.34, maskCy - mh * 0.10);
+                ctx.lineTo(maskCx + mw * 0.34, maskCy - mh * 0.10);
+                ctx.moveTo(maskCx - mw * 0.34, maskCy + mh * 0.16);
+                ctx.lineTo(maskCx + mw * 0.34, maskCy + mh * 0.16);
+                ctx.stroke();
+            }
+
+            // B. 勤用梘液洗手 -> 雙手浮起閃亮潔淨泡泡
+            if (state.actions.wash) {
+                const leftHandX = px - baseHeight * 0.34;
+                const rightHandX = px + baseHeight * 0.34;
+                const handBaseY = deskTopY - baseHeight * 0.14;
+                bubbles.forEach((b, idx) => {
+                    const bx = (idx % 2 === 0 ? leftHandX : rightHandX) + Math.sin(state.time * 3 + b.phase) * 16 * scaleRatio;
+                    const by = handBaseY - ((state.time * 30 + idx * 14) % (54 * scaleRatio));
+                    ctx.fillStyle = 'rgba(186, 230, 253, 0.72)';
+                    ctx.strokeStyle = '#0EA5E9';
+                    ctx.lineWidth = 1.2;
+                    ctx.beginPath();
+                    ctx.arc(bx, by, b.r * Math.max(0.75, scaleRatio), 0, Math.PI * 2);
+                    ctx.fill();
+                    ctx.stroke();
+                });
+            }
+
+            // 暫存目前小病人繪製邊界，供第一身醫生工具精準對位
+            state._patientBounds = { drawX, drawY, drawW, drawH, hasSprite };
+        }
+
+        // 繪製前景第一身「醫生診症木桌」＋ 桌上病歷板與情境道具（覆蓋在小病人腰線前方營造真實景深）
+        function drawDoctorDeskForeground(w, h) {
+            const d = DISEASES[state.diseaseId];
+            const progress = computeCareProgress();
+            const isHealthy = progress.percent === 100;
+            const layout = getClinicLayout(w, h);
+            const { deskTopY, px, baseHeight, isMobile } = layout;
+            const deskH = h - deskTopY;
+
+            // 1. 暖木色診症桌底層＋高解析木桌前景圖（維持自然比例不拉伸）
+            ctx.fillStyle = '#E5B06E';
+            ctx.fillRect(0, deskTopY, w, deskH);
+            if (clinicAssets.deskFg.complete && clinicAssets.deskFg.naturalWidth > 0) {
+                const deskScale = Math.max(w / 1280, deskH / 165);
+                const dW = 1280 * deskScale;
+                const dH = 165 * deskScale;
+                ctx.drawImage(clinicAssets.deskFg, 0, 555, 1280, 165, (w - dW) / 2, deskTopY, dW, dH);
+            }
+            // 桌面頂緣細緻光澤線
+            ctx.fillStyle = 'rgba(255, 245, 224, 0.45)';
+            ctx.fillRect(0, deskTopY, w, 3);
+
+            // 2. 左側木桌上：醫生病歷板（平板與電腦顯示，手機保留給觸控工具列）
+            if (!isMobile && clinicAssets.clipboard.complete && clinicAssets.clipboard.naturalWidth > 0) {
+                const clipH = Math.min(82, deskH * 0.88);
+                const clipW = clipH * (clinicAssets.clipboard.naturalWidth / clinicAssets.clipboard.naturalHeight);
+                ctx.save();
+                ctx.translate(w * 0.09, deskTopY + deskH * 0.46);
+                ctx.rotate(-0.08);
+                ctx.drawImage(clinicAssets.clipboard, -clipW / 2, -clipH / 2, clipW, clipH);
+                ctx.restore();
+            }
+
+            // 3. 擺放在診症桌上的疾病互動道具（玩具／毛巾／溫水杯）
+            if (state.diseaseId === 'hfmd') {
+                const toyX = isMobile ? w * 0.04 : Math.max(w * 0.17, px - baseHeight * 0.68);
+                const toyY = deskTopY - 12;
+                ctx.fillStyle = '#F59E0B';
+                ctx.strokeStyle = '#FFFFFF';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.roundRect(toyX, toyY, 34, 26, 6);
+                ctx.fill();
+                ctx.stroke();
+                ctx.fillStyle = '#FFFFFF';
+                ctx.font = 'bold 10px "Noto Sans TC", sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('玩具', toyX + 17, toyY + 17);
+
+                if (state.showGerms && !state.actions.wash) {
+                    ctx.fillStyle = '#EF4444';
+                    [[toyX + 6, toyY + 5], [toyX + 27, toyY + 9], [toyX + 18, toyY + 22]].forEach(([gx, gy]) => {
+                        ctx.beginPath();
+                        ctx.arc(gx, gy, 2.8 + Math.sin(state.time * 5 + gx) * 0.7, 0, Math.PI * 2);
+                        ctx.fill();
+                    });
+                }
+            }
+
+            if (state.diseaseId === 'pinkeye') {
+                const twX = isMobile ? w * 0.04 : Math.max(w * 0.16, px - baseHeight * 0.72);
+                const twY = deskTopY - 16;
+                ctx.fillStyle = state.actions.noTouch ? '#A7F3D0' : '#FDA4AF';
+                ctx.strokeStyle = '#FFFFFF';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.roundRect(twX, twY, 44, 30, 6);
+                ctx.fill();
+                ctx.stroke();
+                ctx.fillStyle = '#1E293B';
+                ctx.font = 'bold 9.5px "Noto Sans TC", sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText(state.actions.noTouch ? '個人毛巾' : '共用毛巾', twX + 22, twY + 19);
+            }
+
+            if (state.actions.rest && d.isContagious) {
+                const cupX = isMobile ? w * 0.84 : Math.min(w * 0.58, px + baseHeight * 0.44);
+                const cupY = deskTopY - 12;
+                ctx.fillStyle = '#FFFFFF';
+                ctx.strokeStyle = '#0EA5E9';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.roundRect(cupX, cupY, 22, 22, 5);
+                ctx.fill();
+                ctx.stroke();
+                ctx.fillStyle = '#38BDF8';
+                ctx.fillRect(cupX + 3, cupY + 7, 16, 12);
+                ctx.fillStyle = '#0F766E';
+                ctx.font = 'bold 10px "Noto Sans TC", sans-serif';
+                ctx.textAlign = 'center';
+                ctx.fillText('🏠 休息', cupX + 11, cupY - 5);
+            }
+
+            // 桌面右上角完成勳章提示（僅非手機顯示，避免擁擠）
+            if (isHealthy && !isMobile) {
+                const badgeText = `🌟 ${d.shortName}：防護及護理滿分！`;
+                ctx.font = 'bold 12px "Noto Sans TC", sans-serif';
+                const bw = ctx.measureText(badgeText).width + 20;
+                const bx = w - bw - 14;
+                const by = deskTopY + (deskH - 26) / 2;
+                ctx.fillStyle = 'rgba(16, 185, 129, 0.92)';
+                ctx.beginPath();
+                ctx.roundRect(bx, by, bw, 26, 13);
+                ctx.fill();
+                ctx.fillStyle = '#FFFFFF';
+                ctx.textAlign = 'center';
+                ctx.fillText(badgeText, bx + bw / 2, by + 17);
+            }
+        }
+
+        // 繪製第一身醫生手持工具（從右下方滑入至小病人檢查部位）
+        function drawFirstPersonDoctorTool(w, h) {
+            if (!state.activeTool) return;
+            state.activeTool.elapsed += 0.016;
+            const { zone, elapsed, duration } = state.activeTool;
+
+            if (elapsed >= duration) {
+                state.activeTool = null;
+                updateToolButtonsUI(null);
+                return;
+            }
+
+            // 平滑進場 (0~0.35s) -> 檢查停留 (0.35~2.95s) -> 平滑退場 (2.95~3.4s)
+            let ease = 1;
+            if (elapsed < 0.35) {
+                const t = elapsed / 0.35;
+                ease = 1 - Math.pow(1 - t, 3);
+            } else if (elapsed > duration - 0.45) {
+                const t = (duration - elapsed) / 0.45;
+                ease = Math.max(0, t * t);
+            }
+
+            const toolMap = {
+                head:  clinicAssets.thermometer,
+                face:  clinicAssets.stethoscope,
+                hands: clinicAssets.magnifier
+            };
+            const toolImg = toolMap[zone];
+            if (!toolImg || !toolImg.complete || toolImg.naturalWidth === 0) return;
+
+            const layout = getClinicLayout(w, h);
+            const pb = state._patientBounds || {
+                drawX: layout.px - layout.baseHeight * 0.45,
+                drawY: layout.deskTopY - layout.baseHeight,
+                drawW: layout.baseHeight * 0.9,
+                drawH: layout.baseHeight
+            };
+
+            const mobileToolFactor = layout.isMobile ? 0.84 : 1.0;
+            const toolH = layout.baseHeight * (zone === 'face' ? 0.62 : 0.68) * mobileToolFactor;
+            const toolW = toolH * (toolImg.naturalWidth / toolImg.naturalHeight);
+
+            // 精準對準小病人額頭／胸口／手部檢查目標點
+            const targets = {
+                head:  { x: pb.drawX + pb.drawW * 0.66, y: pb.drawY + pb.drawH * 0.24 },
+                face:  { x: pb.drawX + pb.drawW * 0.46, y: pb.drawY + pb.drawH * 0.56 },
+                hands: { x: pb.drawX + pb.drawW * 0.56, y: pb.drawY + pb.drawH * 0.44 }
+            };
+            const dest = targets[zone] || targets.head;
+
+            const startX = dest.x + toolW * 0.65;
+            const startY = h + 10;
+            const hoverY = Math.sin(elapsed * 5) * 3.5;
+            const curX = startX + (dest.x - startX) * ease;
+            const curY = startY + (dest.y - startY) * ease + hoverY;
+
+            ctx.save();
+            ctx.globalAlpha = Math.min(1, ease * 1.4);
+            ctx.drawImage(toolImg, curX, curY, toolW, toolH);
+            ctx.restore();
+        }
+
+        // 繪製右側「微觀觀察放大鏡」：自適應電腦／iPad／手機比例
+        function drawMicroscopePanel(w, h) {
+            const d = DISEASES[state.diseaseId];
+            const layout = getClinicLayout(w, h);
+            const panelCx = layout.magCx;
+            const panelCy = layout.magCy;
+            const radius = layout.magR;
+            const fontSize = layout.isMobile ? 10 : 12;
+
+            // 放大鏡連接虛線（連向小病人）
+            ctx.save();
+            ctx.setLineDash([5, 5]);
+            ctx.strokeStyle = '#0D9488';
+            ctx.lineWidth = 2;
+            ctx.beginPath();
+            ctx.moveTo(layout.px + layout.baseHeight * 0.25, layout.deskTopY - layout.baseHeight * 0.52);
+            ctx.lineTo(panelCx - radius, panelCy);
+            ctx.stroke();
+            ctx.restore();
+
+            // 放大鏡外框陰影與背景
+            ctx.save();
+            ctx.beginPath();
+            ctx.arc(panelCx, panelCy, radius, 0, Math.PI * 2);
+            ctx.fillStyle = '#FFFFFF';
+            ctx.fill();
+            ctx.lineWidth = layout.isMobile ? 3.5 : 5;
+            ctx.strokeStyle = d.isContagious ? '#0D9488' : '#0284C7';
+            ctx.stroke();
+
+            // 裁切內部繪圖區域
+            ctx.clip();
+
+            if (state.diseaseId === 'asthma') {
+                ctx.fillStyle = '#EFF6FF';
+                ctx.fillRect(panelCx - radius, panelCy - radius, radius * 2, radius * 2);
+
+                ctx.fillStyle = '#FDA4AF';
+                ctx.beginPath();
+                ctx.arc(panelCx, panelCy, radius * 0.68, 0, Math.PI * 2);
+                ctx.fill();
+
+                const openR = radius * (0.18 + 0.34 * state.airwayOpen);
+                ctx.fillStyle = '#FFFFFF';
+                ctx.beginPath();
+                ctx.arc(panelCx, panelCy, openR, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.strokeStyle = '#E11D48';
+                ctx.lineWidth = 2.5;
+                ctx.stroke();
+
+                if (state.showGerms) {
+                    particles.slice(0, 12).forEach((p, idx) => {
+                        const ang = state.time * 1.4 + idx * 0.6;
+                        const dist = (state.actions.meds ? openR * 0.65 : radius * 0.45) * (0.4 + 0.5 * Math.sin(state.time + idx));
+                        const x = panelCx + Math.cos(ang) * dist;
+                        const y = panelCy + Math.sin(ang) * dist;
+                        ctx.fillStyle = state.actions.meds ? '#38BDF8' : '#78716C';
+                        ctx.beginPath();
+                        ctx.arc(x, y, (state.actions.meds ? 3.2 : 4) * (layout.isMobile ? 0.78 : 1), 0, Math.PI * 2);
+                        ctx.fill();
+                    });
+                }
+
+                ctx.fillStyle = state.actions.meds ? '#059669' : '#BE123C';
+                ctx.font = `bold ${fontSize}px "Noto Sans TC", sans-serif`;
+                ctx.textAlign = 'center';
+                ctx.fillText(state.actions.meds ? '氣管舒張暢通' : '氣管過敏收窄', panelCx, panelCy + radius * 0.85);
+            } else {
+                const isBlocked = (state.diseaseId === 'flu' && state.actions.mask)
+                    || (state.diseaseId === 'hfmd' && state.actions.wash)
+                    || (state.diseaseId === 'chickenpox' && (state.actions.vaccine || state.actions.noTouch))
+                    || (state.diseaseId === 'pinkeye' && state.actions.noTouch && state.actions.wash);
+
+                ctx.fillStyle = isBlocked ? '#ECFDF5' : '#FFF1F2';
+                ctx.fillRect(panelCx - radius, panelCy - radius, radius * 2, radius * 2);
+
+                if (state.showGerms) {
+                    const count = isBlocked ? 5 : 16;
+                    const germScale = layout.isMobile ? 0.72 : 1;
+                    for (let i = 0; i < count; i++) {
+                        const p = particles[i];
+                        const angle = state.time * (isBlocked ? 0.5 : 1.5) + p.phase;
+                        const rx = panelCx + Math.cos(angle + i) * radius * (isBlocked ? 0.35 : 0.66);
+                        const ry = panelCy + Math.sin(angle * 1.1 + i) * radius * (isBlocked ? 0.35 : 0.60);
+                        const gr = p.r * germScale;
+
+                        ctx.fillStyle = isBlocked ? 'rgba(16, 185, 129, 0.45)' : '#E11D48';
+                        ctx.beginPath();
+                        ctx.arc(rx, ry, gr, 0, Math.PI * 2);
+                        ctx.fill();
+                        if (!isBlocked) {
+                            ctx.strokeStyle = '#FB7185';
+                            ctx.lineWidth = 1.3;
+                            for (let k = 0; k < 4; k++) {
+                                const a = (Math.PI / 2) * k + state.time;
+                                ctx.beginPath();
+                                ctx.moveTo(rx + Math.cos(a) * gr, ry + Math.sin(a) * gr);
+                                ctx.lineTo(rx + Math.cos(a) * (gr + 3 * germScale), ry + Math.sin(a) * (gr + 3 * germScale));
+                                ctx.stroke();
+                            }
+                        }
+                    }
+                }
+
+                if (state.diseaseId === 'flu' && state.actions.mask) {
+                    ctx.strokeStyle = '#0284C7';
+                    ctx.lineWidth = layout.isMobile ? 3.5 : 5;
+                    ctx.beginPath();
+                    ctx.moveTo(panelCx, panelCy - radius);
+                    ctx.lineTo(panelCx, panelCy + radius);
+                    ctx.stroke();
+                }
+
+                ctx.fillStyle = isBlocked ? '#047857' : '#BE123C';
+                ctx.font = `bold ${fontSize}px "Noto Sans TC", sans-serif`;
+                ctx.textAlign = 'center';
+                const statusMsg = isBlocked
+                    ? (state.diseaseId === 'flu' ? '口罩已阻擋飛沫！' : '病菌已受控！')
+                    : (layout.isMobile ? '病菌活躍中' : `${d.transmission}活躍中`);
+                ctx.fillText(statusMsg, panelCx, panelCy + radius * 0.80);
+            }
+
+            ctx.restore();
+
+            // 放大鏡上方標題膠囊
+            const titleText = state.diseaseId === 'asthma'
+                ? (layout.isMobile ? '🔍 氣管放大' : '🔍 氣管微觀放大鏡')
+                : (layout.isMobile ? '🔬 病菌放大' : '🔬 病菌傳播放大鏡');
+            ctx.font = `bold ${fontSize}px "Noto Sans TC", sans-serif`;
+            const tw = ctx.measureText(titleText).width + 16;
+            ctx.fillStyle = 'rgba(15, 23, 42, 0.82)';
+            ctx.beginPath();
+            ctx.roundRect(panelCx - tw / 2, panelCy - radius - 24, tw, 20, 10);
+            ctx.fill();
+            ctx.fillStyle = '#FFFFFF';
+            ctx.textAlign = 'center';
+            ctx.fillText(titleText, panelCx, panelCy - radius - 10);
+        }
+
+        // 繪製畫布上的浮動微粒（飛沫噴出或空氣塵蟎）
+        function drawFloatingEnvParticles(w, h) {
+            if (!state.showGerms) return;
+            const layout = getClinicLayout(w, h);
+            const px = layout.px;
+            const headY = layout.deskTopY - layout.baseHeight * 0.62;
+
+            if (state.diseaseId === 'flu' && !state.actions.mask) {
+                for (let i = 0; i < 10; i++) {
+                    const t = ((state.time * 0.7 + i * 0.13) % 1);
+                    const fx = px + layout.baseHeight * 0.12 + t * (layout.magCx - layout.magR - px);
+                    const fy = headY + 10 + Math.sin(i * 2.1) * t * 32;
+                    ctx.fillStyle = `rgba(244, 63, 94, ${(1 - t) * 0.85})`;
+                    ctx.beginPath();
+                    ctx.arc(fx, fy, 2.8 + (1 - t) * 2.2, 0, Math.PI * 2);
+                    ctx.fill();
+                }
+            } else if (state.diseaseId === 'asthma' && !state.actions.meds) {
+                particles.slice(0, 14).forEach((p, idx) => {
+                    const ax = w * 0.14 + ((p.x + state.time * 0.03) % 0.44) * w;
+                    const ay = h * 0.20 + (p.y * 0.48) * h + Math.sin(state.time * 2 + idx) * 6;
+                    ctx.fillStyle = 'rgba(120, 113, 108, 0.55)';
+                    ctx.beginPath();
+                    ctx.arc(ax, ay, 3.0, 0, Math.PI * 2);
+                    ctx.fill();
+                });
+            }
+        }
+
+        // 繪製點擊檢查時的互動掃描波紋
+        function drawScanEffect() {
+            if (!state.scanEffect) return;
+            state.scanEffect.timer -= 0.03;
+            if (state.scanEffect.timer <= 0) {
+                state.scanEffect = null;
+                return;
+            }
+            const t = 1 - state.scanEffect.timer;
+            ctx.save();
+            ctx.strokeStyle = `rgba(13, 148, 136, ${state.scanEffect.timer})`;
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.arc(state.scanEffect.x, state.scanEffect.y, 12 + t * 36, 0, Math.PI * 2);
+            ctx.stroke();
+            ctx.restore();
+        }
+
+        // 主動畫迴圈（依真實第一身景深圖層順序繪製）
+        function animate() {
+            const w = canvas.logicalWidth || canvas.width;
+            const h = canvas.logicalHeight || canvas.height;
+            state.time += 0.016;
+
+            ctx.clearRect(0, 0, w, h);
+            updateMeters();
+            drawClinicBackground(w, h);       // 1. 診症室牆面與窗戶背景
+            drawPatient(w, h);                // 2. 坐在診症桌對面的小病人
+            drawFloatingEnvParticles(w, h);   // 3. 飛沫／空氣致敏原粒子
+            drawDoctorDeskForeground(w, h);   // 4. 第一身前景診症木桌與病歷夾道具
+            drawMicroscopePanel(w, h);        // 5. 右側微觀放大鏡
+            drawScanEffect();                 // 6. 檢查掃描波紋
+            drawFirstPersonDoctorTool(w, h);  // 7. 第一身醫生手持工具動畫（最前景）
+
+            requestAnimationFrame(animate);
+        }
+
+        function initSimulation() {
+            resizeCanvas();
+            initParticles();
+            updateUI();
+        }
+
+        window.onload = function () {
+            initSimulation();
+            animate();
+            initQuizAndTeacherSettings();
+            initInteractionReminderAndExitGuard();
+        };
+
+        /* ==========================================================================
+         * 課後互動評測 (香港小三常識／科學科 10 題由易到難＋迷思辨析)
+         * ========================================================================== */
+        const QUIZ_QUESTIONS = [
+            // 【第一階：基礎認識題 第 1～3 題】
+            {
+                id: 1,
+                level: '⭐ 基礎認識題',
+                levelClass: 'bg-emerald-100 text-emerald-800',
+                question: '小朋友患上「傷風」或「流行性感冒」時，最常出現哪一組症狀？',
+                options: [
+                    '發燒、咳嗽、流鼻水及喉嚨痛',
+                    '只有腳底長出大量紅疹，完全不會咳嗽',
+                    '牙齒變黑和牙肉流血',
+                    '只有耳朵發癢，沒有其他不適'
+                ],
+                correctIndex: 0,
+                explanation: '傷風和流行性感冒都是常見的呼吸道傳染病，常見症狀包括發燒、咳嗽、打噴嚏、流鼻水、喉嚨痛及身體疲倦。'
+            },
+            {
+                id: 2,
+                level: '⭐ 基礎認識題',
+                levelClass: 'bg-emerald-100 text-emerald-800',
+                question: '哪一種兒童常見疾病會令小朋友的手掌、腳底和口腔出現紅疹或小水疱？',
+                options: [
+                    '紅眼症',
+                    '手足口病',
+                    '哮喘',
+                    '近視'
+                ],
+                correctIndex: 1,
+                explanation: '「手足口病」的典型特徵是發燒，並在手掌、腳底（足）及口腔（口）內出現紅疹、小水疱或潰瘍。'
+            },
+            {
+                id: 3,
+                level: '⭐ 基礎認識題',
+                levelClass: 'bg-emerald-100 text-emerald-800',
+                question: '下列哪一種疾病屬於「非傳染病」，不會由一個小朋友傳染給另一個小朋友？',
+                options: [
+                    '流行性感冒',
+                    '水痘',
+                    '哮喘',
+                    '紅眼症'
+                ],
+                correctIndex: 2,
+                explanation: '哮喘是由氣管過敏收窄引起的「非傳染病」，絕對不會傳染給其他人；而流感、水痘和紅眼症都屬於傳染病。'
+            },
+
+            // 【第二階：傳播途徑與預防應用題 第 4～7 題】
+            {
+                id: 4,
+                level: '⭐⭐ 傳播與預防應用題',
+                levelClass: 'bg-amber-100 text-amber-800',
+                question: '流行性感冒主要透過哪一種途徑傳播，因此生病時要戴上口罩及掩著口鼻打噴嚏？',
+                options: [
+                    '飛沫傳播',
+                    '蚊蟲叮咬傳播',
+                    '看電視時透過螢幕傳播',
+                    '不會透過任何途徑傳播'
+                ],
+                correctIndex: 0,
+                explanation: '流行性感冒病毒主要存在於病人的呼吸道分泌物中，咳嗽或打噴嚏時會隨「飛沫」散播，所以戴口罩能有效阻隔飛沫傳播。'
+            },
+            {
+                id: 5,
+                level: '⭐⭐ 傳播與預防應用題',
+                levelClass: 'bg-amber-100 text-amber-800',
+                question: '要預防「紅眼症（急性結膜炎）」在學校或家中傳播，以下哪一個做法最正確？',
+                options: [
+                    '眼睛發癢時大力用手揉眼睛',
+                    '和家人朋友共用同一條毛巾抹臉',
+                    '勤用梘液洗手、切勿揉眼睛，也不與他人共用毛巾',
+                    '照常到公共泳池游泳'
+                ],
+                correctIndex: 2,
+                explanation: '紅眼症主要經接觸眼部分泌物傳播。切勿揉眼、勤用梘液洗手及不共用毛巾和眼藥水，能有效阻止紅眼症蔓延。'
+            },
+            {
+                id: 6,
+                level: '⭐⭐ 傳播與預防應用題',
+                levelClass: 'bg-amber-100 text-amber-800',
+                question: '如果小朋友患上「水痘」，身上長出很多非常發癢的水疱，應該怎樣護理才正確？',
+                options: [
+                    '把所有水疱用力抓破，讓水流出來',
+                    '切勿抓破水疱以免細菌感染或留疤，並留家休息至所有水疱結痂',
+                    '不用理會，照常回學校和同學玩耍',
+                    '不用洗手，直接用手拿零食吃'
+                ],
+                correctIndex: 1,
+                explanation: '抓破水痘水疱容易造成細菌感染並留下疤痕；而且水痘傳染性極高，應留家休息直至全部水疱完全結痂。'
+            },
+            {
+                id: 7,
+                level: '⭐⭐ 傳播與預防應用題',
+                levelClass: 'bg-amber-100 text-amber-800',
+                question: '日常生活中要有效預防「手足口病」，除了生病留家休息外，哪一項衛生習慣最關鍵？',
+                options: [
+                    '經常以梘液和清水徹底洗手，並定期清潔消毒玩具',
+                    '每天不喝開水',
+                    '把所有窗戶緊閉不讓空氣流通',
+                    '和生病的同學分享同一支水樽'
+                ],
+                correctIndex: 0,
+                explanation: '手足口病主要經接觸受污染的雙手、玩具或唾液傳播，因此經常用梘液徹底洗手（尤其進食前、如廁後）及消毒玩具最有效！'
+            },
+
+            // 【第三階：進階概念與常見迷思辨析題 第 8～10 題】
+            {
+                id: 8,
+                level: '⭐⭐⭐ 進階與迷思辨析題',
+                levelClass: 'bg-purple-100 text-purple-800',
+                question: '【迷思辨析】小明患了一般傷風，他想自行服用上次看醫生剩下的「抗生素」，這個做法正確嗎？',
+                options: [
+                    '正確，抗生素可以醫治所有傷風和流感',
+                    '不正確，一般傷風由病毒引起，抗生素對病毒無效，且不可自行亂服藥物',
+                    '正確，只要多吃兩粒就會立刻退燒',
+                    '不正確，因為生病時完全不可以看醫生'
+                ],
+                correctIndex: 1,
+                explanation: '抗生素只用來對付「細菌」感染，對「病毒」引起的傷風和流行性感冒無效！亂服抗生素更會產生抗藥性，必須按醫生處方服藥。'
+            },
+            {
+                id: 9,
+                level: '⭐⭐⭐ 進階與迷思辨析題',
+                levelClass: 'bg-purple-100 text-purple-800',
+                question: '【迷思辨析】班上有同學患有「哮喘」，我們應該怎樣與他相處？',
+                options: [
+                    '完全遠離他，怕他會把哮喘傳染給我們',
+                    '叫他永遠不要回學校上學',
+                    '正常與他做朋友和相處，因為哮喘不會傳染，只需留意避免讓他接觸二手煙或灰塵',
+                    '叫他不要帶醫生處方的氣管吸入劑'
+                ],
+                correctIndex: 2,
+                explanation: '哮喘是非傳染病，絕對不會傳染！我們應該友善地與患哮喘的同學相處，同時避免製造二手煙或大量塵埃刺激他的氣管。'
+            },
+            {
+                id: 10,
+                level: '⭐⭐⭐ 進階與迷思辨析題',
+                levelClass: 'bg-purple-100 text-purple-800',
+                question: '【綜合應用】按政府衛生署建議接種「流感疫苗」或「水痘疫苗」的主要科學作用是什麼？',
+                options: [
+                    '讓身體預先產生抵抗力（抗體），大大減低受感染或出現嚴重併發症的機會',
+                    '接種後就永遠不需要洗手或保持個人衛生',
+                    '可以一次過醫治哮喘和近視',
+                    '讓小朋友永遠不會再流汗'
+                ],
+                correctIndex: 0,
+                explanation: '接種疫苗能安全地訓練身體的免疫系統預先產生抗體，當真正遇上病毒時能迅速對抗，有效預防疾病或減輕病情！'
+            }
+        ];
+
+        // 測驗狀態管理
+        const quizState = {
+            studentClass: '',
+            studentSeat: '',
+            currentIndex: 0,
+            userAnswers: new Array(10).fill(null),
+            gasUrl: '',
+            hasCompletedQuiz: false,
+            lastScore: null
+        };
+
+        function initQuizAndTeacherSettings() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const apiFromUrl = urlParams.get('api');
+            const savedGasUrl = localStorage.getItem('childhoodDiseasesGasUrl') || '';
+
+            if (apiFromUrl && apiFromUrl.startsWith('http')) {
+                quizState.gasUrl = apiFromUrl.trim();
+                localStorage.setItem('childhoodDiseasesGasUrl', quizState.gasUrl);
+            } else if (savedGasUrl) {
+                quizState.gasUrl = savedGasUrl;
+            }
+
+            document.getElementById('gasUrlInput').value = quizState.gasUrl;
+            updateApiConnectionBadges();
+        }
+
+        function updateApiConnectionBadges() {
+            const dot = document.getElementById('apiStatusDot');
+            const badge = document.getElementById('loginApiBadge');
+            if (quizState.gasUrl) {
+                dot.className = 'w-2 h-2 rounded-full bg-emerald-400 shadow';
+                badge.className = 'mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-200';
+                badge.innerHTML = '<span>✅ 已連線至教師雲端試算表（交卷後自動上傳成績）</span>';
+            } else {
+                dot.className = 'w-2 h-2 rounded-full bg-amber-300';
+                badge.className = 'mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200';
+                badge.innerHTML = '<span>⚠️ 尚未連結教師 Google Sheet（目前為本地練習模式）</span>';
+            }
+        }
+
+        function switchTab(tabName) {
+            const labSec = document.getElementById('labSection');
+            const quizSec = document.getElementById('quizSection');
+            const btnLab = document.getElementById('tabBtnLab');
+            const btnQuiz = document.getElementById('tabBtnQuiz');
+
+            if (tabName === 'lab') {
+                labSec.classList.remove('hidden');
+                quizSec.classList.add('hidden');
+                btnLab.className = 'btn-touch px-3 py-1.5 rounded-lg bg-white text-teal-700 font-black text-xs sm:text-sm shadow-sm flex items-center gap-1.5';
+                btnQuiz.className = 'btn-touch px-3 py-1.5 rounded-lg text-white hover:bg-white/15 font-bold text-xs sm:text-sm flex items-center gap-1.5 transition';
+                resizeCanvas();
+            } else {
+                labSec.classList.add('hidden');
+                quizSec.classList.remove('hidden');
+                btnQuiz.className = 'btn-touch px-3 py-1.5 rounded-lg bg-white text-teal-700 font-black text-xs sm:text-sm shadow-sm flex items-center gap-1.5';
+                btnLab.className = 'btn-touch px-3 py-1.5 rounded-lg text-white hover:bg-white/15 font-bold text-xs sm:text-sm flex items-center gap-1.5 transition';
+            }
+        }
+
+        function startQuiz(e) {
+            e.preventDefault();
+            const cVal = document.getElementById('inputClass').value.trim();
+            const sVal = document.getElementById('inputSeat').value.trim();
+            const errBox = document.getElementById('loginErrorMsg');
+
+            if (!cVal || !sVal) {
+                errBox.classList.remove('hidden');
+                return;
+            }
+            errBox.classList.add('hidden');
+
+            quizState.studentClass = cVal;
+            quizState.studentSeat = sVal;
+            quizState.currentIndex = 0;
+            quizState.userAnswers = new Array(10).fill(null);
+
+            document.getElementById('displayClass').textContent = cVal;
+            document.getElementById('displaySeat').textContent = sVal;
+
+            document.getElementById('quizLoginCard').classList.add('hidden');
+            document.getElementById('quizResultCard').classList.add('hidden');
+            document.getElementById('quizPlayCard').classList.remove('hidden');
+
+            renderQuestionNav();
+            renderCurrentQuestion();
+        }
+
+        function renderQuestionNav() {
+            const nav = document.getElementById('questionNavPills');
+            nav.innerHTML = '';
+            let answeredCount = 0;
+
+            QUIZ_QUESTIONS.forEach((q, idx) => {
+                const isAnswered = quizState.userAnswers[idx] !== null;
+                if (isAnswered) answeredCount++;
+                const isCurrent = idx === quizState.currentIndex;
+
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.textContent = idx + 1;
+                btn.onclick = () => {
+                    quizState.currentIndex = idx;
+                    renderQuestionNav();
+                    renderCurrentQuestion();
+                };
+
+                let baseClass = 'py-1.5 rounded-lg font-black text-xs sm:text-sm transition border-2 ';
+                if (isCurrent) {
+                    baseClass += 'border-teal-600 bg-teal-600 text-white shadow-sm scale-105';
+                } else if (isAnswered) {
+                    baseClass += 'border-emerald-400 bg-emerald-50 text-emerald-800';
+                } else {
+                    baseClass += 'border-slate-200 bg-slate-50 text-slate-500 hover:bg-slate-100';
+                }
+                btn.className = baseClass;
+                nav.appendChild(btn);
+            });
+
+            document.getElementById('answeredCountText').textContent = answeredCount;
+        }
+
+        function renderCurrentQuestion() {
+            const idx = quizState.currentIndex;
+            const q = QUIZ_QUESTIONS[idx];
+            const labels = ['A', 'B', 'C', 'D'];
+
+            document.getElementById('qNumberBadge').textContent = `第 ${idx + 1} 題 / 共 10 題`;
+            const diffBadge = document.getElementById('qDifficultyBadge');
+            diffBadge.textContent = q.level;
+            diffBadge.className = `text-xs font-bold px-3 py-1 rounded-full ${q.levelClass}`;
+
+            document.getElementById('qTitleText').textContent = q.question;
+
+            const optContainer = document.getElementById('qOptionsContainer');
+            optContainer.innerHTML = '';
+
+            q.options.forEach((optText, optIdx) => {
+                const isSelected = quizState.userAnswers[idx] === optIdx;
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.onclick = () => selectOption(optIdx);
+
+                btn.className = isSelected
+                    ? 'btn-touch w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 border-teal-600 bg-teal-50/90 text-teal-950 font-bold flex items-center gap-3 shadow-sm'
+                    : 'btn-touch w-full text-left p-3.5 sm:p-4 rounded-2xl border-2 border-slate-200 bg-white hover:border-teal-300 hover:bg-slate-50 text-slate-700 font-medium flex items-center gap-3 transition';
+
+                const circleClass = isSelected
+                    ? 'w-8 h-8 rounded-xl bg-teal-600 text-white font-black flex items-center justify-center shrink-0 text-sm'
+                    : 'w-8 h-8 rounded-xl bg-slate-100 text-slate-600 font-black flex items-center justify-center shrink-0 text-sm';
+
+                btn.innerHTML = `
+                    <span class="${circleClass}">${labels[optIdx]}</span>
+                    <span class="text-sm sm:text-base leading-snug">${optText}</span>
+                `;
+                optContainer.appendChild(btn);
+            });
+
+            document.getElementById('btnPrevQ').disabled = (idx === 0);
+            const btnNext = document.getElementById('btnNextQ');
+            const btnSubmit = document.getElementById('btnSubmitQuiz');
+
+            if (idx === QUIZ_QUESTIONS.length - 1) {
+                btnNext.classList.add('hidden');
+                btnSubmit.classList.remove('hidden');
+            } else {
+                btnNext.classList.remove('hidden');
+                const allDone = quizState.userAnswers.every(a => a !== null);
+                btnSubmit.classList.toggle('hidden', !allDone);
+            }
+        }
+
+        function selectOption(optIdx) {
+            quizState.userAnswers[quizState.currentIndex] = optIdx;
+            document.getElementById('quizWarningBox').classList.add('hidden');
+            renderQuestionNav();
+            renderCurrentQuestion();
+        }
+
+        function prevQuestion() {
+            if (quizState.currentIndex > 0) {
+                quizState.currentIndex--;
+                renderQuestionNav();
+                renderCurrentQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            if (quizState.currentIndex < QUIZ_QUESTIONS.length - 1) {
+                quizState.currentIndex++;
+                renderQuestionNav();
+                renderCurrentQuestion();
+            }
+        }
+
+        function jumpToFirstUnanswered() {
+            const firstEmpty = quizState.userAnswers.findIndex(a => a === null);
+            if (firstEmpty !== -1) {
+                quizState.currentIndex = firstEmpty;
+                document.getElementById('quizWarningBox').classList.add('hidden');
+                renderQuestionNav();
+                renderCurrentQuestion();
+            }
+        }
+
+        async function submitQuiz() {
+            const unansweredCount = quizState.userAnswers.filter(a => a === null).length;
+            if (unansweredCount > 0) {
+                const warnBox = document.getElementById('quizWarningBox');
+                document.getElementById('quizWarningText').textContent = `你還有 ${unansweredCount} 題尚未作答喔！請完成所有題目再交卷。`;
+                warnBox.classList.remove('hidden');
+                return;
+            }
+
+            const labels = ['A', 'B', 'C', 'D'];
+            let correctCount = 0;
+            const answersSummary = [];
+
+            QUIZ_QUESTIONS.forEach((q, idx) => {
+                const userPick = quizState.userAnswers[idx];
+                const isCorrect = (userPick === q.correctIndex);
+                if (isCorrect) correctCount++;
+                answersSummary.push(`${labels[userPick]}(${isCorrect ? 'O' : 'X'})`);
+            });
+
+            const totalScore = correctCount * 10;
+            quizState.hasCompletedQuiz = true;
+            quizState.lastScore = totalScore;
+
+            document.getElementById('quizPlayCard').classList.add('hidden');
+            document.getElementById('quizResultCard').classList.remove('hidden');
+
+            document.getElementById('resClass').textContent = quizState.studentClass;
+            document.getElementById('resSeat').textContent = quizState.studentSeat;
+            document.getElementById('resScore').textContent = totalScore;
+
+            const trophy = document.getElementById('resultTrophy');
+            const comment = document.getElementById('resComment');
+            if (totalScore === 100) {
+                trophy.textContent = '🏆';
+                comment.textContent = '滿分 100 分！你是超級小小健康醫生！';
+            } else if (totalScore >= 80) {
+                trophy.textContent = '🌟';
+                comment.textContent = '表現非常優秀！你已經掌握了兒童常見疾病的預防與護理重點！';
+            } else if (totalScore >= 60) {
+                trophy.textContent = '👍';
+                comment.textContent = '不錯喔！看看下方的逐題解析，把錯的觀念弄清楚會更棒！';
+            } else {
+                trophy.textContent = '💪';
+                comment.textContent = '加油！建議先細看下方解析，再回到「小小醫生診症室」操作練習一次喔！';
+            }
+
+            renderReviewList();
+
+            await uploadScoreToGoogleSheet({
+                studentClass: quizState.studentClass,
+                studentSeat: quizState.studentSeat,
+                score: totalScore,
+                correctCount: correctCount,
+                answersSummary: answersSummary
+            });
+        }
+
+        async function uploadScoreToGoogleSheet(payload) {
+            const statusBox = document.getElementById('uploadStatusBox');
+            const statusText = document.getElementById('uploadStatusText');
+
+            if (!quizState.gasUrl) {
+                statusBox.className = 'mt-5 max-w-xl mx-auto p-3.5 rounded-2xl border text-sm font-bold flex flex-col sm:flex-row items-center justify-center gap-2 bg-amber-50 border-amber-200 text-amber-800';
+                statusText.textContent = '⚠️ 尚未連結老師的 Google Sheet（本地練習模式），你可以點擊下方「下載成績單 (CSV)」保存紀錄。';
+                return;
+            }
+
+            statusBox.className = 'mt-5 max-w-xl mx-auto p-3.5 rounded-2xl border text-sm font-bold flex items-center justify-center gap-2 bg-sky-50 border-sky-200 text-sky-800';
+            statusText.textContent = '⏳ 正在將你的成績傳送至老師的 Google Sheet，請稍候...';
+
+            try {
+                await fetch(quizState.gasUrl, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(payload)
+                });
+                statusBox.className = 'mt-5 max-w-xl mx-auto p-3.5 rounded-2xl border text-sm font-bold flex items-center justify-center gap-2 bg-emerald-50 border-emerald-200 text-emerald-800';
+                statusText.textContent = '✅ 成績已成功上傳至老師的 Google Sheet！老師已經可以查看你的分數囉！';
+            } catch (err) {
+                statusBox.className = 'mt-5 max-w-xl mx-auto p-3.5 rounded-2xl border text-sm font-bold flex items-center justify-center gap-2 bg-red-50 border-red-200 text-red-800';
+                statusText.textContent = '❌ 網路連線異常，自動上傳失敗。請點擊下方「下載成績單 (CSV)」交給老師。';
+            }
+        }
+
+        function renderReviewList() {
+            const container = document.getElementById('reviewListContainer');
+            container.innerHTML = '';
+            const labels = ['A', 'B', 'C', 'D'];
+
+            QUIZ_QUESTIONS.forEach((q, idx) => {
+                const userPick = quizState.userAnswers[idx];
+                const isCorrect = (userPick === q.correctIndex);
+
+                const card = document.createElement('div');
+                card.className = isCorrect
+                    ? 'p-4 rounded-2xl border-2 border-emerald-200 bg-emerald-50/40'
+                    : 'p-4 rounded-2xl border-2 border-red-200 bg-red-50/40';
+
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                        <span class="font-black text-sm ${isCorrect ? 'text-emerald-700' : 'text-red-700'}">
+                            ${isCorrect ? '✅ 答對了 (+10分)' : '❌ 答錯了 (0分)'} ｜ 第 ${idx + 1} 題
+                        </span>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${q.levelClass}">${q.level}</span>
+                    </div>
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-2">${q.question}</p>
+                    <div class="text-xs sm:text-sm space-y-1 mb-2.5">
+                        <div class="${isCorrect ? 'text-emerald-800 font-bold' : 'text-red-700 font-bold'}">
+                            你的選擇：(${labels[userPick]}) ${q.options[userPick]}
+                        </div>
+                        ${!isCorrect ? `<div class="text-emerald-800 font-bold">正確答案：(${labels[q.correctIndex]}) ${q.options[q.correctIndex]}</div>` : ''}
+                    </div>
+                    <div class="bg-white/90 p-3 rounded-xl border border-slate-200/80 text-xs sm:text-sm text-slate-700 leading-relaxed">
+                        <span class="font-black text-teal-700">💡 健康小解析：</span>${q.explanation}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        let isDownloadingCsv = false;
+        function downloadCSVResult() {
+            const labels = ['A', 'B', 'C', 'D'];
+            let correctCount = 0;
+            const detailCols = QUIZ_QUESTIONS.map((q, idx) => {
+                const u = quizState.userAnswers[idx];
+                const ok = u === q.correctIndex;
+                if (ok) correctCount++;
+                return `${labels[u]}(${ok ? 'O' : 'X'})`;
+            });
+            const score = correctCount * 10;
+            const nowStr = new Date().toLocaleString('zh-TW');
+
+            const csvHeader = '提交時間,班級,學號,總分,答對題數,Q1,Q2,Q3,Q4,Q5,Q6,Q7,Q8,Q9,Q10\n';
+            const csvRow = `"${nowStr}","${quizState.studentClass}","${quizState.studentSeat}",${score},"${correctCount}/10",${detailCols.join(',')}\n`;
+            const blob = new Blob(['\uFEFF' + csvHeader + csvRow], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+
+            isDownloadingCsv = true;
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `兒童常患疾病測驗成績_${quizState.studentClass}_${quizState.studentSeat}.csv`;
+            a.click();
+            setTimeout(() => {
+                URL.revokeObjectURL(url);
+                isDownloadingCsv = false;
+            }, 500);
+        }
+
+        function retryQuiz() {
+            quizState.currentIndex = 0;
+            quizState.userAnswers = new Array(10).fill(null);
+            document.getElementById('quizResultCard').classList.add('hidden');
+            document.getElementById('quizPlayCard').classList.remove('hidden');
+            renderQuestionNav();
+            renderCurrentQuestion();
+        }
+
+        /* ==========================================================================
+         * 標準課堂機制：每 15 次互動點擊評估提醒 + 關閉網頁前評估完成提醒
+         * ========================================================================== */
+        const QUIZ_PROMPT_INTERVAL = 15;
+        let labInteractionCount = 0;
+
+        function initInteractionReminderAndExitGuard() {
+            // 監聽診症室所有互動按鈕點擊（使用捕獲階段確保不因按鈕 innerHTML 更新而漏計）
+            const labSectionEl = document.getElementById('labSection');
+            labSectionEl.addEventListener('click', (e) => {
+                if (e.target.closest('button')) {
+                    recordLabInteraction();
+                }
+            }, true);
+
+            // 監聽畫布直接點擊檢查區域
+            canvas.addEventListener('click', (e) => {
+                const rect = canvas.getBoundingClientRect();
+                const cx = e.clientX - rect.left;
+                const cy = e.clientY - rect.top;
+                const layout = getClinicLayout(rect.width, rect.height);
+                if (cx > rect.width * 0.12 && cx < rect.width * 0.96 && cy > rect.height * 0.18 && cy <= layout.deskTopY + 10) {
+                    recordLabInteraction();
+                }
+            });
+
+            // 關閉或重新整理網頁前提醒：是否已完成測驗評估
+            window.addEventListener('beforeunload', (e) => {
+                if (isDownloadingCsv) return;
+                const message = quizState.hasCompletedQuiz
+                    ? '你確定要離開網頁嗎？你已完成課後測驗評估。'
+                    : '提醒：你尚未完成「課後小測驗」評估！請問是否確定要關閉網頁？';
+                e.preventDefault();
+                e.returnValue = message;
+
+                setTimeout(() => {
+                    showExitReminderModal();
+                }, 150);
+
+                return message;
+            });
+
+            // 支援 Escape 鍵關閉彈窗
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (!document.getElementById('examReportModal').classList.contains('hidden')) closeExamReportModal();
+                    if (!document.getElementById('quizPromptModal').classList.contains('hidden')) closeQuizPromptModal();
+                    if (!document.getElementById('exitReminderModal').classList.contains('hidden')) closeExitReminderModal();
+                    if (!document.getElementById('teacherModal').classList.contains('hidden')) closeTeacherModal();
+                }
+            });
+        }
+
+        function recordLabInteraction() {
+            labInteractionCount += 1;
+            if (labInteractionCount > 0 && labInteractionCount % QUIZ_PROMPT_INTERVAL === 0) {
+                setTimeout(() => {
+                    openQuizPromptModal();
+                }, 0);
+            }
+        }
+
+        function openQuizPromptModal() {
+            closeExamReportModal();
+            document.getElementById('quizPromptCountText').textContent = labInteractionCount;
+            const msgEl = document.getElementById('quizPromptMessage');
+            if (quizState.hasCompletedQuiz) {
+                msgEl.textContent = `你已經累積操作了 ${labInteractionCount} 次診症互動！（你先前已完成測驗，得分 ${quizState.lastScore} 分）要不要再次前往測試評估區域複習或挑戰？`;
+            } else {
+                msgEl.textContent = `你已經累積操作了 ${labInteractionCount} 次診症互動囉！現在要不要前往「課後小測驗 (10題)」測試一下你對兒童常見疾病的了解？`;
+            }
+            document.getElementById('quizPromptModal').classList.remove('hidden');
+        }
+
+        function closeQuizPromptModal() {
+            document.getElementById('quizPromptModal').classList.add('hidden');
+        }
+
+        function goToQuizFromPrompt() {
+            closeQuizPromptModal();
+            switchTab('quiz');
+        }
+
+        function showExitReminderModal() {
+            const icon = document.getElementById('exitReminderIcon');
+            const title = document.getElementById('exitReminderTitle');
+            const desc = document.getElementById('exitReminderDesc');
+            const quizBtn = document.getElementById('exitReminderQuizBtn');
+
+            if (quizState.hasCompletedQuiz) {
+                icon.textContent = '✅';
+                icon.className = 'inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-600 text-3xl mb-3 shadow-inner';
+                title.textContent = '離開前確認：你已完成測驗評估！';
+                desc.textContent = `你已完成「課後小測驗 (10題)」（本次得分：${quizState.lastScore} 分）。如需再查看解析或下載成績單，可以前往測驗區確認喔！`;
+                quizBtn.textContent = '📊 查看測驗結果';
+            } else {
+                icon.textContent = '📋';
+                icon.className = 'inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-amber-100 text-amber-600 text-3xl mb-3 shadow-inner';
+                title.textContent = '離開前小提醒：是否已完成測驗評估？';
+                desc.textContent = '你似乎還沒完成「課後小測驗 (10題)」評估喔！建議先完成測驗並上傳成績給老師後再關閉網頁。';
+                quizBtn.textContent = '📝 前往測驗評估';
+            }
+            document.getElementById('exitReminderModal').classList.remove('hidden');
+        }
+
+        function closeExitReminderModal() {
+            document.getElementById('exitReminderModal').classList.add('hidden');
+        }
+
+        function goToQuizFromExitReminder() {
+            closeExitReminderModal();
+            switchTab('quiz');
+        }
+
+        /* ==========================================================================
+         * 教師設定彈窗控制邏輯（密碼 ricci2627 保護）
+         * ========================================================================== */
+        const TEACHER_PASSWORD = ['r', 'i', 'c', 'c', 'i', '2', '6', '2', '7'].join('');
+
+        function openTeacherModal() {
+            const authView = document.getElementById('teacherAuthView');
+            const settingsView = document.getElementById('teacherSettingsView');
+            const pwdInput = document.getElementById('teacherPwdInput');
+            const pwdError = document.getElementById('teacherPwdError');
+
+            authView.classList.remove('hidden');
+            settingsView.classList.add('hidden');
+            pwdInput.value = '';
+            pwdInput.type = 'password';
+            pwdError.classList.add('hidden');
+            document.getElementById('teacherModalToast').classList.add('hidden');
+
+            document.getElementById('teacherModal').classList.remove('hidden');
+            setTimeout(() => pwdInput.focus(), 50);
+        }
+
+        function verifyTeacherPassword(e) {
+            e.preventDefault();
+            const pwdInput = document.getElementById('teacherPwdInput');
+            const pwdError = document.getElementById('teacherPwdError');
+            const entered = pwdInput.value.trim();
+
+            if (entered === TEACHER_PASSWORD) {
+                pwdError.classList.add('hidden');
+                pwdInput.value = '';
+                document.getElementById('teacherAuthView').classList.add('hidden');
+                document.getElementById('teacherSettingsView').classList.remove('hidden');
+                document.getElementById('gasUrlInput').value = quizState.gasUrl;
+            } else {
+                pwdError.classList.remove('hidden');
+                pwdInput.classList.remove('animate-shake');
+                void pwdInput.offsetWidth;
+                pwdInput.classList.add('animate-shake');
+                pwdInput.select();
+            }
+        }
+
+        function clearTeacherPwdError() {
+            document.getElementById('teacherPwdError').classList.add('hidden');
+        }
+
+        function toggleTeacherPwdVisibility() {
+            const pwdInput = document.getElementById('teacherPwdInput');
+            pwdInput.type = pwdInput.type === 'password' ? 'text' : 'password';
+            pwdInput.focus();
+        }
+
+        function closeTeacherModal() {
+            document.getElementById('teacherModal').classList.add('hidden');
+            document.getElementById('teacherPwdInput').value = '';
+            document.getElementById('teacherPwdInput').type = 'password';
+            document.getElementById('teacherAuthView').classList.remove('hidden');
+            document.getElementById('teacherSettingsView').classList.add('hidden');
+            document.getElementById('teacherPwdError').classList.add('hidden');
+        }
+
+        function showTeacherToast(msg) {
+            const toast = document.getElementById('teacherModalToast');
+            toast.textContent = msg;
+            toast.classList.remove('hidden');
+        }
+
+        function saveGasUrl() {
+            const val = document.getElementById('gasUrlInput').value.trim();
+            if (val && !val.startsWith('https://script.google.com/')) {
+                showTeacherToast('⚠️ 請確認網址是否為 https://script.google.com/ 開頭的網頁應用程式網址喔！');
+                return;
+            }
+            quizState.gasUrl = val;
+            localStorage.setItem('childhoodDiseasesGasUrl', val);
+            updateApiConnectionBadges();
+            showTeacherToast(val ? '✅ 已成功儲存 Google Sheet 接收網址！' : 'ℹ️ 已清空網址設定。');
+        }
+
+        function clearGasUrl() {
+            document.getElementById('gasUrlInput').value = '';
+            quizState.gasUrl = '';
+            localStorage.removeItem('childhoodDiseasesGasUrl');
+            updateApiConnectionBadges();
+            showTeacherToast('🗑️ 已清除雲端連結設定。');
+        }
+
+        function copyGasCode() {
+            const codeArea = document.getElementById('gasCodeBlock');
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(codeArea.value).catch(() => {
+                    codeArea.select();
+                    document.execCommand('copy');
+                });
+            } else {
+                codeArea.select();
+                document.execCommand('copy');
+            }
+            showTeacherToast('📋 已複製 Google Apps Script 程式碼！請貼到 Google 試算表的 Apps Script 中。');
+        }
+
+        function copyShareLink() {
+            const val = document.getElementById('gasUrlInput').value.trim();
+            if (!val) {
+                showTeacherToast('⚠️ 請先在上方貼上你的 Google Apps Script 網址並儲存喔！');
+                return;
+            }
+            saveGasUrl();
+            const baseUrl = window.location.href.split('?')[0];
+            const shareUrl = `${baseUrl}?api=${encodeURIComponent(val)}`;
+
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(shareUrl).catch(() => {
+                    const tempInput = document.createElement('input');
+                    tempInput.value = shareUrl;
+                    document.body.appendChild(tempInput);
+                    tempInput.select();
+                    document.execCommand('copy');
+                    document.body.removeChild(tempInput);
+                });
+            } else {
+                const tempInput = document.createElement('input');
+                tempInput.value = shareUrl;
+                document.body.appendChild(tempInput);
+                tempInput.select();
+                document.execCommand('copy');
+                document.body.removeChild(tempInput);
+            }
+
+            showTeacherToast('🔗 已複製「學生專用網址」！學生打開此網址做完測驗就會自動上傳成績到你的試算表。');
+        }
+    </script>
+</body>
+</html>
