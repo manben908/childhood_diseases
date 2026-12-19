@@ -130,7 +130,7 @@
         <section id="observationCard" class="bg-white/95 border-l-8 border-teal-500 rounded-2xl shadow-sm p-3.5 md:p-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 transition-all duration-300">
             <div class="flex items-start gap-3">
                 <div id="obsIcon" class="w-12 h-12 sm:w-14 sm:h-14 bg-teal-50 border border-teal-100 p-1 rounded-xl shrink-0 flex items-center justify-center overflow-hidden">
-                    <img id="obsIconImg" src="./assets/patient_flu.png?v=blue2" alt="小病人圖示" class="w-full h-full object-contain">
+                    <img id="obsIconImg" src="./assets/patient_flu.png?v=blue3" alt="小病人圖示" class="w-full h-full object-contain">
                 </div>
                 <div>
                     <div class="flex flex-wrap items-center gap-2">
@@ -216,7 +216,7 @@
                 </div>
                 <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3 gap-2">
                     <button id="btnDisease_flu" onclick="selectDisease('flu')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-teal-600 bg-teal-50 text-teal-800 font-bold text-xs shadow-sm">
-                        <img src="./assets/patient_flu.png?v=blue2" alt="傷風／流感" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
+                        <img src="./assets/patient_flu.png?v=blue3" alt="傷風／流感" class="w-10 h-10 object-contain mb-0.5 pointer-events-none">
                         <span>傷風／流感</span>
                     </button>
                     <button id="btnDisease_hfmd" onclick="selectDisease('hfmd')" class="btn-touch flex flex-col items-center justify-center p-2 rounded-xl border-2 border-slate-200 bg-slate-50 hover:bg-teal-50 text-slate-700 font-bold text-xs">
@@ -826,7 +826,7 @@
 
         // 預載自訂手繪風格小病人圖示（統一藍色衣服＋依每張圖實際口鼻位置精準對齊口罩）
         const PATIENT_SPRITE_META = {
-            flu:        { src: './assets/patient_flu.png?v=blue2',        heightScale: 1.18, xOffset: -10, maskX: 0.565, maskY: 0.595, maskW: 0.30 },
+            flu:        { src: './assets/patient_flu.png?v=blue3',        heightScale: 1.18, xOffset: 10,  maskX: 0.435, maskY: 0.595, maskW: 0.30 },
             hfmd:       { src: './assets/patient_hfmd.png?v=blue2',       heightScale: 1.00, xOffset: 0,   maskX: 0.485, maskY: 0.515, maskW: 0.28 },
             chickenpox: { src: './assets/patient_chickenpox.png?v=blue2', heightScale: 1.00, xOffset: 0,   maskX: 0.500, maskY: 0.515, maskW: 0.28 },
             pinkeye:    { src: './assets/patient_pinkeye.png?v=blue2',    heightScale: 1.03, xOffset: -4,  maskX: 0.555, maskY: 0.515, maskW: 0.34 },
